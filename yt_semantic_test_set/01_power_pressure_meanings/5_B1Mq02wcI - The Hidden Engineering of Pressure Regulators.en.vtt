@@ -1,0 +1,716 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.440 --> 00:00:05.360
+If you have a fluid-filled system of&nbsp;
+pipes in your life, whether liquid or gas,&nbsp;&nbsp;
+
+00:00:05.360 --> 00:00:10.040
+(and who among us doesn’t?) there’s a very&nbsp;
+good chance that it passes through a simple&nbsp;&nbsp;
+
+00:00:10.040 --> 00:00:16.240
+device at some point on its journey to you.&nbsp;
+This device is almost unbelievably reliable&nbsp;&nbsp;
+
+00:00:16.240 --> 00:00:22.400
+for a purely mechanical system, and it has&nbsp;
+changed very little since the mid 1800s.&nbsp;&nbsp;
+
+00:00:22.400 --> 00:00:27.600
+So reliable that there’s a good chance you’ve&nbsp;
+probably never serviced or replaced one and maybe&nbsp;&nbsp;
+
+00:00:27.600 --> 00:00:33.840
+never even noticed one, despite them controlling&nbsp;
+so many aspects of our everyday lives. Of course,&nbsp;&nbsp;
+
+00:00:33.840 --> 00:00:37.840
+I’m talking about pressure regulators.&nbsp;
+But don’t let the jargon bore you,&nbsp;&nbsp;
+
+00:00:37.840 --> 00:00:44.280
+because these things are fascinating. They’re&nbsp;
+basically Victorian-era mechanical computers,&nbsp;&nbsp;
+
+00:00:44.280 --> 00:00:50.040
+and I cut one in half so we can see how it works.&nbsp;
+I’m Grady and this is Practical Engineering.
+
+00:00:59.320 --> 00:01:05.120
+“Control theory” is the branch of engineering&nbsp;
+that we use to describe managing dynamic systems,&nbsp;&nbsp;
+
+00:01:05.120 --> 00:01:09.400
+including the flow of fluids in pipes. I&nbsp;
+have a bunch of videos and demonstrations&nbsp;&nbsp;
+
+00:01:09.400 --> 00:01:14.920
+of just how dynamic those systems can get.&nbsp;
+A fundamental idea in this field is that, to&nbsp;&nbsp;
+
+00:01:14.920 --> 00:01:21.600
+garner any amount of control, you need some kind&nbsp;
+of feedback. And this is not a complicated idea.
+
+00:01:21.600 --> 00:01:26.000
+Say I want to control the pressure in my&nbsp;
+garden hose. I can put a pressure gauge on it,&nbsp;&nbsp;
+
+00:01:26.000 --> 00:01:31.040
+look at that gauge, and adjust the valve&nbsp;
+until I hit my setpoint. If something changes,&nbsp;&nbsp;
+
+00:01:31.040 --> 00:01:36.160
+like someone flushing all the toilets in the&nbsp;
+house simultaneously, I’m the feedback loop.&nbsp;&nbsp;
+
+00:01:36.160 --> 00:01:40.800
+I look at the gauge and make the change to get&nbsp;
+the pressure back to where it’s supposed to be.
+
+00:01:40.800 --> 00:01:45.160
+In fact, this exact situation (more&nbsp;
+or less) contributed to the pressure&nbsp;&nbsp;
+
+00:01:45.160 --> 00:01:51.120
+regulation equipment that we know and&nbsp;
+love today. The legend goes that in 1876,&nbsp;&nbsp;
+
+00:01:51.120 --> 00:01:56.480
+a massive fire broke out in Marshalltown,&nbsp;
+Iowa. William Fisher, a city engineer,&nbsp;&nbsp;
+
+00:01:56.480 --> 00:02:02.080
+spent all day and all night adjusting the&nbsp;
+throttle on steam-driven pumps by hand&nbsp;&nbsp;
+
+00:02:02.080 --> 00:02:07.400
+to manage the water pressure in the system to&nbsp;
+help the firefighters. Exhausted by the effort,&nbsp;&nbsp;
+
+00:02:07.400 --> 00:02:13.160
+he went on to develop the constant pressure pump&nbsp;
+governor, a precursor to the modern pressure&nbsp;&nbsp;
+
+00:02:13.160 --> 00:02:19.000
+regulators that are absolutely ubiquitous today.&nbsp;
+And I really mean that. Let’s take a little tour.
+
+00:02:19.000 --> 00:02:24.400
+One of the easiest regulators to find is on an air&nbsp;
+compressor. You generally want the reservoir as&nbsp;&nbsp;
+
+00:02:24.400 --> 00:02:29.720
+full as possible, which means pressurizing it to a&nbsp;
+level higher than what you would actually want out&nbsp;&nbsp;
+
+00:02:29.720 --> 00:02:35.160
+of the hose. Every air tool has its own maximum&nbsp;
+pressure, so you have a knob like this so that,&nbsp;&nbsp;
+
+00:02:35.160 --> 00:02:40.200
+no matter how much higher the pressure in the&nbsp;
+tank is, you get a consistent and controllable&nbsp;&nbsp;
+
+00:02:40.200 --> 00:02:47.200
+pressure out. If you use pressurized tanks of gas&nbsp;
+like oxygen, argon, or propane - exact same thing.&nbsp;&nbsp;
+
+00:02:47.200 --> 00:02:52.840
+You’re almost always going to see a regulator&nbsp;
+on top to control the pressure leaving the tank.&nbsp;&nbsp;
+
+00:02:52.840 --> 00:02:56.960
+Maybe you have a natural gas connection&nbsp;
+to your house. In most cases, residential&nbsp;&nbsp;
+
+00:02:56.960 --> 00:03:02.840
+plumbing and appliances are designed for very low&nbsp;
+pressures, like a half a psi or about 30 millibar.&nbsp;&nbsp;
+
+00:03:02.840 --> 00:03:07.320
+That’s great for getting gas from your basement&nbsp;
+up to your kitchen, but it’s hard to get gas to&nbsp;&nbsp;
+
+00:03:07.320 --> 00:03:12.760
+flow long distances at those pressures, so the&nbsp;
+lines feeding houses are usually at pressures&nbsp;&nbsp;
+
+00:03:12.760 --> 00:03:17.600
+quite a bit higher. You don’t want high pressure&nbsp;
+explosive gas in the walls of your house, so&nbsp;&nbsp;
+
+00:03:17.600 --> 00:03:23.600
+it has to be regulated down at the meter. That’s&nbsp;
+the pancake shaped device you often see outside.&nbsp;&nbsp;
+
+00:03:23.600 --> 00:03:29.800
+Even a standard pressure cooker has a regulator&nbsp;
+on top. A weight on top of a small pipe balances&nbsp;&nbsp;
+
+00:03:29.800 --> 00:03:35.200
+the steam pressure inside, providing only enough&nbsp;
+release to maintain a constant pressure inside.
+
+00:03:35.200 --> 00:03:40.000
+It’s not just gases either. The pressure in&nbsp;
+your water main can be too high for residential&nbsp;&nbsp;
+
+00:03:40.000 --> 00:03:44.240
+plumbing, so you might have a pressure&nbsp;
+reducing valve on your water service line.&nbsp;&nbsp;
+
+00:03:44.240 --> 00:03:48.440
+Most internal combustion vehicles have&nbsp;
+regulators that manage fuel pressure&nbsp;&nbsp;
+
+00:03:48.440 --> 00:03:52.680
+between the pump and injectors. And, of&nbsp;
+course, there are countless industrial&nbsp;&nbsp;
+
+00:03:52.680 --> 00:03:57.760
+applications of pressure regulators used&nbsp;
+in factories, power plants, and more.&nbsp;&nbsp;
+
+00:03:57.760 --> 00:04:01.800
+If you can find a pipe anywhere in&nbsp;
+the world, there’s a good chance that,&nbsp;&nbsp;
+
+00:04:01.800 --> 00:04:07.840
+no matter what’s in it, somewhere along it is a&nbsp;
+pressure regulating device. By the way, the stakes&nbsp;&nbsp;
+
+00:04:07.840 --> 00:04:14.080
+associated with pressure regulation are extremely&nbsp;
+high, particularly when it comes to natural gas.
+
+00:04:15.480 --> 00:04:21.800
+In 2018, the Merrimack Valley in Massachusetts&nbsp;
+saw over a hundred structures damaged by fire&nbsp;&nbsp;
+
+00:04:21.800 --> 00:04:27.720
+and explosions, 22 people injured, and&nbsp;
+1 dead all as part of a single incident.&nbsp;&nbsp;
+
+00:04:27.720 --> 00:04:32.600
+It all came down to a mistake made during&nbsp;
+a pipe replacement project that kept the&nbsp;&nbsp;
+
+00:04:32.600 --> 00:04:38.120
+regulators from working correctly. This was a&nbsp;
+system where pressure was regulated down at a&nbsp;&nbsp;
+
+00:04:38.120 --> 00:04:43.560
+district level instead of each individual&nbsp;
+meter. The mistake sent natural gas into&nbsp;&nbsp;
+
+00:04:43.560 --> 00:04:48.400
+homes and businesses at pressures way above&nbsp;
+what the plumbing was designed to handle,&nbsp;&nbsp;
+
+00:04:48.400 --> 00:04:53.840
+ultimately resulting in one of the worst&nbsp;
+natural gas disasters in American history.&nbsp;&nbsp;
+
+00:04:53.840 --> 00:04:58.320
+I covered the whole story in a video a while&nbsp;
+back if you want to learn more after this.
+
+00:04:58.320 --> 00:05:04.160
+Here’s the thing: it’s not that complicated&nbsp;
+to reduce the pressure in a stream of fluid.&nbsp;&nbsp;
+
+00:05:04.160 --> 00:05:09.160
+Basically any kind of obstruction to the flow&nbsp;
+will do it. A simple way to do it is to put&nbsp;&nbsp;
+
+00:05:09.160 --> 00:05:14.840
+a flat plate with a hole inside the pipe. But a&nbsp;
+graph will show you why it’s not quite that easy.&nbsp;&nbsp;
+
+00:05:14.840 --> 00:05:20.040
+Let’s assume you have a constant pressure on&nbsp;
+the inlet side. If you graph the outlet pressure&nbsp;&nbsp;
+
+00:05:20.040 --> 00:05:25.040
+as a function of flow rate through the pipe,&nbsp;
+you don’t get a flat line, but a curve. And,&nbsp;&nbsp;
+
+00:05:25.040 --> 00:05:30.560
+critically, when there’s no flow, the pressure on&nbsp;
+the outlet side is the same as the inlet. There’s&nbsp;&nbsp;
+
+00:05:30.560 --> 00:05:36.520
+no reduction at all. If you let the pressure on&nbsp;
+the inlet vary, things get even more complicated.&nbsp;&nbsp;
+
+00:05:36.520 --> 00:05:42.560
+It’s easy to see why a static device, like an&nbsp;
+orifice plate, is not a very good regulator.&nbsp;&nbsp;
+
+00:05:42.560 --> 00:05:48.480
+There’s no feedback and no control. You definitely&nbsp;
+get a lower pressure in some situations, but if&nbsp;&nbsp;
+
+00:05:48.480 --> 00:05:54.360
+you need a consistent pressure that doesn’t exceed&nbsp;
+some maximum level, this is not going to work.
+
+00:05:54.360 --> 00:06:00.760
+Early gas regulators were bulky contraptions, but&nbsp;
+actually pretty simple. You could suspend an iron&nbsp;&nbsp;
+
+00:06:00.760 --> 00:06:06.880
+bell in a tank of water. A cast iron cone was&nbsp;
+attached to the top of the bell, sliding inside&nbsp;&nbsp;
+
+00:06:06.880 --> 00:06:12.600
+the inlet pipe. If the pressure inside the bell&nbsp;
+rose, it would float upward, pulling the cone too.&nbsp;&nbsp;
+
+00:06:12.600 --> 00:06:17.240
+The higher the cone is, the more restriction&nbsp;
+you get on the inlet pipe, decreasing the flow&nbsp;&nbsp;
+
+00:06:17.240 --> 00:06:22.160
+to maintain a consistent pressure leaving&nbsp;
+the device. It’s a pretty clever invention,&nbsp;&nbsp;
+
+00:06:22.160 --> 00:06:29.320
+but not entirely practical. The water level had&nbsp;
+to be maintained; it could freeze or get gross;&nbsp;&nbsp;
+
+00:06:29.320 --> 00:06:35.000
+the metal corrodes. And importantly, when it&nbsp;
+failed, it didn’t fail safely. If the bell sprung&nbsp;&nbsp;
+
+00:06:35.000 --> 00:06:40.880
+a leak or the counterweight cable broke, the cone&nbsp;
+would fall downward, fully opening the inlet.
+
+00:06:40.880 --> 00:06:45.480
+Modern regulators have a few features&nbsp;
+that improve on the original idea,&nbsp;&nbsp;
+
+00:06:47.000 --> 00:06:51.480
+and I happen to have a natural gas&nbsp;
+regulator so we can take a look inside.&nbsp;&nbsp;
+
+00:06:51.480 --> 00:06:56.320
+This is a used regulator that probably came&nbsp;
+from a large commercial building or a light&nbsp;&nbsp;
+
+00:06:56.320 --> 00:07:00.520
+industrial setting. And it’s actually&nbsp;
+built by Fisher Controls, the company&nbsp;&nbsp;
+
+00:07:00.520 --> 00:07:06.360
+William Fisher started after his firefighting&nbsp;
+pump throttling experience. Not a sponsor,&nbsp;&nbsp;
+
+00:07:06.360 --> 00:07:10.600
+but I like to think he would appreciate&nbsp;
+us cutting it up to learn more about it.&nbsp;&nbsp;
+
+00:07:10.600 --> 00:07:15.680
+I tried to be strategic about this to allow a&nbsp;
+look inside without it completely falling apart.
+
+00:07:17.040 --> 00:07:21.640
+From the outside, it kind of looks like gas would&nbsp;
+make a straight shot through, but when you cut&nbsp;&nbsp;
+
+00:07:21.640 --> 00:07:26.720
+it open, you can see that there's a separation&nbsp;
+here where the regulator connects to the line.&nbsp;&nbsp;
+
+00:07:26.720 --> 00:07:32.720
+I have it set where the discharge is pointed down.&nbsp;
+Gas has to pass through this valve to make it to&nbsp;&nbsp;
+
+00:07:32.720 --> 00:07:38.400
+the discharge side, and you can see that, past&nbsp;
+the valve, the discharge side is connected to this&nbsp;&nbsp;
+
+00:07:38.400 --> 00:07:44.040
+chamber in the main body of the regulator. Inside&nbsp;
+the chamber is this flexible membrane called the&nbsp;&nbsp;
+
+00:07:44.040 --> 00:07:49.520
+diaphragm sandwiched between the two sides of&nbsp;
+the housing. It’s a little floppier than usual,&nbsp;&nbsp;
+
+00:07:49.520 --> 00:07:53.960
+since I cut the whole thing in half, but&nbsp;
+hopefully you can still see how this works.
+
+00:07:53.960 --> 00:07:59.400
+This regulator has a stiffening plate attached&nbsp;
+to the diaphragm that acts against a spring at&nbsp;&nbsp;
+
+00:07:59.400 --> 00:08:04.200
+the top. The spring is a little too stiff for&nbsp;
+me to show you the full range of motion, so I’m&nbsp;&nbsp;
+
+00:08:04.200 --> 00:08:09.720
+going to take the seat off just to demonstrate.&nbsp;
+Let’s say there’s no demand for gas downstream.&nbsp;&nbsp;
+
+00:08:09.720 --> 00:08:15.080
+In that case, the pressure in the discharge line&nbsp;
+will build up, pushing the diaphragm upward.&nbsp;&nbsp;
+
+00:08:15.080 --> 00:08:19.680
+The diaphragm is connected to this&nbsp;
+lever, which is connected to a poppet,&nbsp;&nbsp;
+
+00:08:19.680 --> 00:08:24.720
+which pushes up against an orifice to close&nbsp;
+the valve, preventing gas from flowing.
+
+00:08:24.720 --> 00:08:28.960
+Let’s say someone opens a valve&nbsp;
+downstream, like a stove or a heater.&nbsp;&nbsp;
+
+00:08:28.960 --> 00:08:33.120
+As the gas flows out of the system, the&nbsp;
+pressure in the discharge line will fall,&nbsp;&nbsp;
+
+00:08:33.120 --> 00:08:38.000
+reducing the pressure on the diaphragm. The&nbsp;
+spring at the top will push the diaphragm down,&nbsp;&nbsp;
+
+00:08:38.000 --> 00:08:43.640
+lowering the lever, and opening the poppet so that&nbsp;
+gas can start flowing. If the demand increases,&nbsp;&nbsp;
+
+00:08:43.640 --> 00:08:48.400
+the pressure will drop further, lowering the&nbsp;
+diaphragm and opening the valve even more.&nbsp;&nbsp;
+
+00:08:48.400 --> 00:08:53.400
+And this system will constantly adjust to the&nbsp;
+downstream pressure, throttling the valve to keep&nbsp;&nbsp;
+
+00:08:53.400 --> 00:08:59.720
+it consistent - a completely mechanical control&nbsp;
+loop maintaining equilibrium. Any difference&nbsp;&nbsp;
+
+00:08:59.720 --> 00:09:05.320
+in the setpoint and actual downstream pressure&nbsp;
+creates a proportional movement of the diaphragm&nbsp;&nbsp;
+
+00:09:05.320 --> 00:09:10.080
+and poppet valve. And it’s adjustable too: The&nbsp;
+compression of the spring at the top can be&nbsp;&nbsp;
+
+00:09:10.080 --> 00:09:16.240
+increased or decreased, which allows you to dial&nbsp;
+in the exact pressure the regulator will supply.
+
+00:09:16.240 --> 00:09:22.960
+This is just so impressive to me. It’s a dead&nbsp;
+simple idea, but it does such an important job.&nbsp;&nbsp;
+
+00:09:22.960 --> 00:09:28.320
+But one of the difficulties, especially with&nbsp;
+natural gas, is that, like all mechanical devices,&nbsp;&nbsp;
+
+00:09:28.320 --> 00:09:33.400
+there’s some friction in the system. I mentioned&nbsp;
+that the downstream pressure of natural gas is&nbsp;&nbsp;
+
+00:09:33.400 --> 00:09:41.040
+pretty low. This regulator has an outlet range&nbsp;
+of about 1.5 to 3 psi above ambient air pressure,&nbsp;&nbsp;
+
+00:09:41.040 --> 00:09:47.520
+or about 100 to 200 millibar. Force is pressure&nbsp;
+times area. If the area of the diaphragm was&nbsp;&nbsp;
+
+00:09:47.520 --> 00:09:52.680
+small, the total force from the gas pressure&nbsp;
+acting against the spring would be practically&nbsp;&nbsp;
+
+00:09:52.680 --> 00:09:57.680
+indistinguishable within that range, especially&nbsp;
+when you consider the friction of the lever and&nbsp;&nbsp;
+
+00:09:57.680 --> 00:10:03.360
+valve. That’s why the diaphragm in natural&nbsp;
+gas regulators is so big. Even small changes&nbsp;&nbsp;
+
+00:10:03.360 --> 00:10:08.240
+in pressure create large difference&nbsp;
+in force, so you get more sensitivity,&nbsp;&nbsp;
+
+00:10:08.240 --> 00:10:13.080
+and the valve positions are more closely&nbsp;
+tied to the actual changes in pressure.
+
+00:10:13.080 --> 00:10:18.560
+You might see an issue with this design though:&nbsp;
+For the valve to open wider to allow more flow,&nbsp;&nbsp;
+
+00:10:18.560 --> 00:10:23.480
+the diaphragm must move down. For the&nbsp;
+diaphragm to move down, the pressure holding&nbsp;&nbsp;
+
+00:10:23.480 --> 00:10:28.400
+it up (the downstream pressure) must drop.&nbsp;
+Engineers call this droop, which I love. But&nbsp;&nbsp;
+
+00:10:28.400 --> 00:10:34.040
+there is still some variability in the downstream&nbsp;
+pressure. Pressure is tied to the valve position,&nbsp;&nbsp;
+
+00:10:34.040 --> 00:10:41.120
+so it’s necessary that it be allowed to fluctuate&nbsp;
+some. It will never be rock solid in this model.&nbsp;&nbsp;
+
+00:10:41.120 --> 00:10:46.640
+If you need that, the solution is usually&nbsp;
+a pilot-operated regulator. In this design,&nbsp;&nbsp;
+
+00:10:46.640 --> 00:10:52.160
+the downstream pressure is connected to a&nbsp;
+tiny, ultra-sensitive pilot regulator, and&nbsp;&nbsp;
+
+00:10:52.160 --> 00:10:58.080
+that regulator basically uses the higher-pressure&nbsp;
+inlet gas to move the main valve. In this way,&nbsp;&nbsp;
+
+00:10:58.080 --> 00:11:04.800
+you can go from 0 percent to 100 percent flow&nbsp;
+with almost no change in downstream pressure.
+
+00:11:04.800 --> 00:11:09.880
+Regulators can also be sensitive to inlet&nbsp;
+pressure. You can see on my model that the&nbsp;&nbsp;
+
+00:11:09.880 --> 00:11:15.520
+inlet pressure acts against the spring to open&nbsp;
+the valve. Of course the valve is a lot smaller&nbsp;&nbsp;
+
+00:11:15.520 --> 00:11:20.320
+than the diaphragm, so the effect isn’t as big,&nbsp;
+but there’s still a relationship between inlet&nbsp;&nbsp;
+
+00:11:20.320 --> 00:11:26.280
+pressure and outlet pressure, which isn’t always&nbsp;
+ideal. A lot of regulators work the opposite way,&nbsp;&nbsp;
+
+00:11:26.280 --> 00:11:31.520
+where the inlet pressure acts to close the&nbsp;
+valve. If you use a regulator on a tank,&nbsp;&nbsp;
+
+00:11:31.520 --> 00:11:37.560
+this can cause the counterintuitive issue of&nbsp;
+discharge pressure spiking as the tank empties,&nbsp;&nbsp;
+
+00:11:37.560 --> 00:11:41.560
+since the inlet to the regulator isn’t&nbsp;
+pushing as hard to close the valve.&nbsp;&nbsp;
+
+00:11:41.560 --> 00:11:46.440
+If you want to reduce this sensitivity, you&nbsp;
+can use a two stage regulator where you drop&nbsp;&nbsp;
+
+00:11:46.440 --> 00:11:52.400
+the pressure in steps. Let the first stage handle&nbsp;
+the coarse reduction, providing a more consistent&nbsp;&nbsp;
+
+00:11:52.400 --> 00:11:57.840
+inlet pressure to the second stage which can&nbsp;
+then keep the discharge pressure rock steady.
+
+00:11:57.840 --> 00:12:03.240
+One thing this regulator doesn’t do is&nbsp;
+fail closed. If this diaphragm rips,&nbsp;&nbsp;
+
+00:12:03.240 --> 00:12:07.960
+the outlet pressure won’t be able to push&nbsp;
+it upward to close the valve. So we have to&nbsp;&nbsp;
+
+00:12:07.960 --> 00:12:13.320
+account for that potential in other ways.&nbsp;
+Lots of gas systems will use a secondary,&nbsp;&nbsp;
+
+00:12:13.320 --> 00:12:18.040
+redundant regulator set to a slightly&nbsp;
+higher pressure that will take over if&nbsp;&nbsp;
+
+00:12:18.040 --> 00:12:23.760
+the primary fails. There is also a circuit&nbsp;
+breaker equivalent for gas systems called an&nbsp;&nbsp;
+
+00:12:23.760 --> 00:12:30.760
+overpressure shut-off or slam-shut. This model&nbsp;
+uses another option: an internal relief valve.
+
+00:12:30.760 --> 00:12:35.960
+Say the pressure on the discharge end somehow got&nbsp;
+too high. Maybe something got stuck in the valve,&nbsp;&nbsp;
+
+00:12:35.960 --> 00:12:40.800
+keeping it from fully closing. Or maybe&nbsp;
+the discharge line was exposed to sunlight,&nbsp;&nbsp;
+
+00:12:40.800 --> 00:12:46.880
+expanding the gas inside. In this case, the&nbsp;
+diaphragm can bottom out and act against this&nbsp;&nbsp;
+
+00:12:46.880 --> 00:12:52.000
+secondary spring, lifting off this plate.&nbsp;
+Gas is allowed to escape through a hole&nbsp;&nbsp;
+
+00:12:52.000 --> 00:12:57.080
+in the center of the diaphragm into the top&nbsp;
+half of the casing and out of this vent hole.&nbsp;&nbsp;
+
+00:12:57.080 --> 00:13:02.160
+And here we have another valve called a&nbsp;
+flapper. It can open inward to balance&nbsp;&nbsp;
+
+00:13:02.160 --> 00:13:07.560
+the pressure inside the regulator. And it can&nbsp;
+open outward if the relief valve activates,&nbsp;&nbsp;
+
+00:13:07.560 --> 00:13:12.680
+letting the excess pressure escape. The regulator&nbsp;
+would normally be mounted like this so the vent&nbsp;&nbsp;
+
+00:13:12.680 --> 00:13:18.640
+points downward, keeping rain out. And it has&nbsp;
+a screen so bugs don’t make a home inside.
+
+00:13:18.640 --> 00:13:24.240
+Obviously, this has some tradeoffs. This regulator&nbsp;
+has to be mounted outside or be attached to a&nbsp;&nbsp;
+
+00:13:24.240 --> 00:13:29.880
+ventilation pipe running outdoors to make sure&nbsp;
+it’s not releasing gas into a closed space.&nbsp;&nbsp;
+
+00:13:29.880 --> 00:13:34.600
+Even so, you don’t necessarily want to&nbsp;
+vent a bunch of natural gas outside.&nbsp;&nbsp;
+
+00:13:34.600 --> 00:13:39.600
+But because of the odorant that’s added to&nbsp;
+it, the idea is that someone would notice&nbsp;&nbsp;
+
+00:13:39.600 --> 00:13:45.360
+pretty quickly that some part of the system is&nbsp;
+malfunctioning and shut the line down for repairs.
+
+00:13:45.360 --> 00:13:50.120
+Like every part of engineering, it’s a&nbsp;
+game of tradeoffs: pressure versus flow,&nbsp;&nbsp;
+
+00:13:50.120 --> 00:13:57.360
+capacity versus cost, accuracy versus redundancy,&nbsp;
+and safety here versus safety there. I just&nbsp;&nbsp;
+
+00:13:57.360 --> 00:14:01.840
+love that there’s stuff like this out there,&nbsp;
+pretty much anywhere you’re willing to look,&nbsp;&nbsp;
+
+00:14:01.840 --> 00:14:05.680
+doing an essential job that&nbsp;
+few people even consider,&nbsp;&nbsp;
+
+00:14:05.680 --> 00:14:11.040
+and that their basic function really&nbsp;
+hasn’t changed in centuries. Samuel Clegg,&nbsp;&nbsp;
+
+00:14:11.040 --> 00:14:16.360
+one of the early engineers in natural gas systems&nbsp;
+had this to say about the pressure regulator:&nbsp;&nbsp;
+
+00:14:16.360 --> 00:14:22.280
+“Its use is nowhere sufficiently appreciated.&nbsp;
+Had it been a complicated piece of machinery,&nbsp;&nbsp;
+
+00:14:22.280 --> 00:14:27.800
+or expensive in its first cost and after&nbsp;
+application, objections to its adoption would&nbsp;&nbsp;
+
+00:14:27.800 --> 00:14:34.000
+not have been surprising; but it is perfectly&nbsp;
+simple: its action is certain and unvarying, and&nbsp;&nbsp;
+
+00:14:34.000 --> 00:14:40.360
+its first cost inconsiderable.” Nearly 200 years&nbsp;
+later, I couldn’t have put it any better myself.
+
+00:14:41.360 --> 00:14:47.320
+Cutting up that regulator was kind of a tricky&nbsp;
+job. Even for a relatively simple device,&nbsp;&nbsp;
+
+00:14:47.320 --> 00:14:50.760
+it had a lot of separate parts.&nbsp;
+If you’ve ever designed anything,&nbsp;&nbsp;
+
+00:14:50.760 --> 00:14:56.440
+you know that it’s pretty easy to let that&nbsp;
+part count add up. And for hobbyists like me,&nbsp;&nbsp;
+
+00:14:56.440 --> 00:15:02.360
+every part designed is a part that has to be made.&nbsp;
+But it’s not quite true with today’s sponsor,&nbsp;&nbsp;
+
+00:15:02.360 --> 00:15:06.800
+SendCutSend. Don’t get me wrong, I love&nbsp;
+spending time out in the shop, but it&nbsp;&nbsp;
+
+00:15:06.800 --> 00:15:13.200
+is so nice to have a little help, especially&nbsp;
+when accuracy, precision, and quality matter.
+
+00:15:13.200 --> 00:15:19.040
+Send-cut-send makes the process so effortless.&nbsp;
+They give anyone with a CAD file access to laser&nbsp;&nbsp;
+
+00:15:19.040 --> 00:15:25.000
+cutting, CNC machining, bending, powder coating,&nbsp;
+and more. And you don’t even have to be a CAD&nbsp;&nbsp;
+
+00:15:25.000 --> 00:15:30.600
+expert, because they have a bunch of these premade&nbsp;
+templates you can modify to fit your needs. I&nbsp;&nbsp;
+
+00:15:30.600 --> 00:15:36.080
+build a lot of engineering demonstrations, and&nbsp;
+SendCutSend has made that so much more fun by&nbsp;&nbsp;
+
+00:15:36.080 --> 00:15:42.040
+opening the door that I just otherwise wouldn’t&nbsp;
+have been able to do without expensive machines.
+
+00:15:42.040 --> 00:15:46.160
+They don’t have minimum quantities.&nbsp;
+It’s super fast, super easy, and made&nbsp;&nbsp;
+
+00:15:46.160 --> 00:15:51.320
+in the USA. SendCutSend has completely&nbsp;
+changed my workflow out in the shop,&nbsp;&nbsp;
+
+00:15:51.320 --> 00:15:55.520
+and they support what I’m doing on the channel.&nbsp;
+This is the easiest recommendation I can make:&nbsp;&nbsp;
+
+00:15:55.520 --> 00:16:01.080
+If you need parts made from metal, acrylic, or&nbsp;
+any of the other materials they have available,&nbsp;&nbsp;
+
+00:16:01.080 --> 00:16:05.840
+the link below is going to give you a discount&nbsp;
+on your first order. I really appreciate their&nbsp;&nbsp;
+
+00:16:05.840 --> 00:16:10.520
+support, and I hope you give them a try. Thank&nbsp;
+you for watching, and let me know what you think.
+

@@ -1,0 +1,955 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.480 --> 00:00:06.480
+I have a hot take: I really like transmission&nbsp;
+towers. Sure, a lot of people hate them,&nbsp;&nbsp;
+
+00:00:06.480 --> 00:00:12.800
+and some people even actively campaign against&nbsp;
+them. And to be fair, they are kind of obtrusive&nbsp;&nbsp;
+
+00:00:12.800 --> 00:00:19.280
+on the landscape. But so much of our modern&nbsp;
+life is hidden behind shiny enclosures or&nbsp;&nbsp;
+
+00:00:19.280 --> 00:00:24.960
+abstracted away from us without a single hint&nbsp;
+on the outside about what’s happening on the&nbsp;&nbsp;
+
+00:00:24.960 --> 00:00:30.720
+inside. Electrical transmission lines are the&nbsp;
+opposite. They’re out in the open for anyone&nbsp;&nbsp;
+
+00:00:30.720 --> 00:00:36.480
+to have a look - a constant reminder of what it&nbsp;
+takes to power the world… They’ve just been this&nbsp;&nbsp;
+
+00:00:36.480 --> 00:00:42.560
+way in so many places for so long that now they&nbsp;
+kind of blend in. You might not have ever taken&nbsp;&nbsp;
+
+00:00:42.560 --> 00:00:48.560
+a moment to really look at one of these towers.&nbsp;
+I want to show you why you should, because some&nbsp;&nbsp;
+
+00:00:48.560 --> 00:00:54.080
+engineers spend their entire careers figuring&nbsp;
+out all the little details that go into them,&nbsp;&nbsp;
+
+00:00:54.080 --> 00:00:59.047
+and that’s really worth appreciating. I’m&nbsp;
+Grady, and this is Practical Engineering.
+
+00:01:06.320 --> 00:01:12.160
+When it comes to overhead electric lines, one&nbsp;
+of the most important constraints is clearance.&nbsp;&nbsp;
+
+00:01:12.160 --> 00:01:18.160
+We’re used to energized cables having some type&nbsp;
+of rubberized insulation around them. That’s not&nbsp;&nbsp;
+
+00:01:18.160 --> 00:01:23.920
+how it works at high voltage; too heavy, too&nbsp;
+expensive. So, they’re just bare conductors,&nbsp;&nbsp;
+
+00:01:23.920 --> 00:01:30.160
+and we basically use the air as insulation.&nbsp;
+The problem is that, depending on the voltage,&nbsp;&nbsp;
+
+00:01:30.160 --> 00:01:36.750
+electrical current can ionize and flow through the&nbsp;
+air over a certain distance, a phenomenon known as arcing. 
+
+00:01:38.382 --> 00:01:43.760
+So energized conductors have to maintain&nbsp;
+space between each other, from the ground,&nbsp;&nbsp;
+
+00:01:43.760 --> 00:01:49.680
+from trees, and even from the tower that supports&nbsp;
+them. You can’t hold up electrical conductors with&nbsp;&nbsp;
+
+00:01:49.680 --> 00:01:56.880
+just vibes, so we use porcelain, glass, or polymer&nbsp;
+insulators as the attachment point. And the tower&nbsp;&nbsp;
+
+00:01:56.880 --> 00:02:02.800
+that holds those insulators is basically the&nbsp;
+space in between. There is a practically endless&nbsp;&nbsp;
+
+00:02:02.800 --> 00:02:07.600
+number of ways you can arrange these wires,&nbsp;
+depending on what you want to accomplish,&nbsp;&nbsp;
+
+00:02:07.600 --> 00:02:12.160
+and that’s part of the reason that there is so&nbsp;
+much variety in the towers you see in the wild.
+
+00:02:12.160 --> 00:02:15.200
+But before we get into the&nbsp;
+ultra high voltage lines,&nbsp;&nbsp;
+
+00:02:15.200 --> 00:02:20.560
+let’s start with the simplest structure used&nbsp;
+to carry overhead electric lines: the humble&nbsp;&nbsp;
+
+00:02:20.560 --> 00:02:26.560
+utility pole. These are usually made of wood in&nbsp;
+the US where it’s a fairly abundant material,&nbsp;&nbsp;
+
+00:02:26.560 --> 00:02:32.240
+but across the world you often see them made&nbsp;
+of concrete, tubular steel, or even fiberglass.&nbsp;&nbsp;
+
+00:02:32.240 --> 00:02:37.760
+Generally, they carry distribution-level&nbsp;
+voltage, somewhere between 10 and 15 kilovolts,&nbsp;&nbsp;
+
+00:02:37.760 --> 00:02:44.080
+but sometimes up to 35 kV. This is generally&nbsp;
+classified as medium voltage, or you’ll&nbsp;&nbsp;
+
+00:02:44.080 --> 00:02:49.760
+sometimes just hear it referred to as primary&nbsp;
+voltage, especially by distribution linesworkers&nbsp;&nbsp;
+
+00:02:49.760 --> 00:02:55.360
+to distinguish it from the lower, secondary&nbsp;
+voltage that connects to building service panels.
+
+00:02:55.360 --> 00:03:02.080
+An electric arc usually requires about 20&nbsp;
+to 30 kV per centimeter to jump an air gap,&nbsp;&nbsp;
+
+00:03:02.080 --> 00:03:07.040
+so you actually don’t need much clearance at&nbsp;
+all around medium voltage conductors to avoid&nbsp;&nbsp;
+
+00:03:07.040 --> 00:03:13.120
+the issue. That’s why the insulators that support&nbsp;
+overhead distribution lines are relatively small.&nbsp;&nbsp;
+
+00:03:13.120 --> 00:03:18.320
+Of course there are other clearance issues on&nbsp;
+a utility pole to consider. To avoid contact&nbsp;&nbsp;
+
+00:03:18.320 --> 00:03:24.000
+with vehicles or pedestrians, there are minimum&nbsp;
+heights above the ground. There are also minimum&nbsp;&nbsp;
+
+00:03:24.000 --> 00:03:29.600
+distances for low voltage and communications&nbsp;
+lines on the pole so crews can still work on&nbsp;&nbsp;
+
+00:03:29.600 --> 00:03:35.200
+those lines without getting close to the medium&nbsp;
+voltage stuff. And the lines themselves need to&nbsp;&nbsp;
+
+00:03:35.200 --> 00:03:40.480
+be separated enough on the pole to avoid&nbsp;
+being blown into each other mid-span.
+
+00:03:40.480 --> 00:03:45.920
+There’s a lot you can notice on a typical utility&nbsp;
+pole just looking at the primary conductors. If&nbsp;&nbsp;
+
+00:03:45.920 --> 00:03:50.880
+you’ve never done it before, it’s a pretty&nbsp;
+interesting exercise to just take a walk from&nbsp;&nbsp;
+
+00:03:50.880 --> 00:03:56.880
+your house and follow the line. It’s actually&nbsp;
+pretty easy to do if everything’s overhead.&nbsp;&nbsp;
+
+00:03:56.880 --> 00:04:01.120
+Look at the transformer that feeds your&nbsp;
+house; trace it through the cutout to the&nbsp;&nbsp;
+
+00:04:01.120 --> 00:04:06.080
+primary conductor, and just see where that&nbsp;
+goes. Are you on a branch that connects to&nbsp;&nbsp;
+
+00:04:06.080 --> 00:04:10.800
+a main feeder from the substation? If you&nbsp;
+only have one or two phases on the pole,&nbsp;&nbsp;
+
+00:04:10.800 --> 00:04:16.880
+probably so. Most grid infrastructure uses three&nbsp;
+energized phases, so if you see less than that,&nbsp;&nbsp;
+
+00:04:16.880 --> 00:04:21.280
+they had to split up somewhere. Which&nbsp;
+distribution substation feeds your&nbsp;&nbsp;
+
+00:04:21.280 --> 00:04:26.720
+neighborhood and what else is connected to it?&nbsp;
+What’s the last house or building on the line?
+
+00:04:26.720 --> 00:04:31.680
+It might seem a little silly, but I really&nbsp;
+think it’s worth getting to know the actual&nbsp;&nbsp;
+
+00:04:31.680 --> 00:04:35.520
+infrastructure that you depend on&nbsp;
+every day. It’s not mystical stuff;&nbsp;&nbsp;
+
+00:04:35.520 --> 00:04:39.760
+it’s mostly just wires. But there’s&nbsp;
+something special about turning&nbsp;&nbsp;
+
+00:04:39.760 --> 00:04:45.600
+a substation into my substation.&nbsp;
+Knowing a bit more about the actual,&nbsp;&nbsp;
+
+00:04:45.600 --> 00:04:51.600
+specific pathway that the power you depend&nbsp;
+on physically travels is deeply satisfying.&nbsp;&nbsp;
+
+00:04:51.600 --> 00:04:57.360
+I feel the same way about water towers and&nbsp;
+sewage lift stations, but that’s another video.
+
+00:04:57.360 --> 00:05:02.240
+Just because of the sheer scale of distribution&nbsp;
+infrastructure, these poles are relatively&nbsp;&nbsp;
+
+00:05:02.240 --> 00:05:06.640
+standardized. Most of these parts can be&nbsp;
+picked up from a catalog without a lot of&nbsp;&nbsp;
+
+00:05:06.640 --> 00:05:11.840
+detailed engineering involved. Many utilities&nbsp;
+develop their own standards and maintain&nbsp;&nbsp;
+
+00:05:11.840 --> 00:05:17.200
+relationships with equipment distributors, so&nbsp;
+the engineers can put together designs quickly,&nbsp;&nbsp;
+
+00:05:17.200 --> 00:05:23.680
+crews know how to maintain and swap equipment, and&nbsp;
+so on. When we level up to the transmission side,&nbsp;&nbsp;
+
+00:05:23.680 --> 00:05:28.720
+that changes a lot. You don’t just buy&nbsp;
+transmission towers "off the rack.”
+
+00:05:28.720 --> 00:05:34.800
+To move bulk electricity over long distances,&nbsp;
+we boost the voltage much higher. Losses are&nbsp;&nbsp;
+
+00:05:34.800 --> 00:05:38.800
+a function of electrical current, and the&nbsp;
+higher the voltage, the lower the current&nbsp;&nbsp;
+
+00:05:38.800 --> 00:05:43.520
+needed to move the same amount of power. A&nbsp;
+while back, I did a demonstration of this&nbsp;&nbsp;
+
+00:05:43.520 --> 00:05:49.440
+by powering my wife’s hair dryer on two tiny&nbsp;
+lines of magnet wire by raising the voltage&nbsp;&nbsp;
+
+00:05:49.440 --> 00:05:54.880
+(and bringing it back down) with a couple&nbsp;
+of microwave transformers. Transmission line&nbsp;&nbsp;
+
+00:05:54.880 --> 00:06:01.280
+voltage classes vary by location, but generally&nbsp;
+anything up to 230 kilovolts is high voltage,&nbsp;&nbsp;
+
+00:06:01.280 --> 00:06:09.840
+from there to 765 kV is extra high voltage, and&nbsp;
+anything above that is ultra-high voltage. And&nbsp;&nbsp;
+
+00:06:09.840 --> 00:06:15.920
+at that level, those centimeters of clearance&nbsp;
+needed at medium voltage become many meters.
+
+00:06:15.920 --> 00:06:21.600
+The structures that support overhead transmission&nbsp;
+lines are typically called towers or pylons, and&nbsp;&nbsp;
+
+00:06:21.600 --> 00:06:27.280
+they are often custom-engineered for a specific&nbsp;
+project. That’s because there are so many things&nbsp;&nbsp;
+
+00:06:27.280 --> 00:06:33.680
+to balance. Of course, there’s cost. Transmission&nbsp;
+lines are extremely capital intensive projects.&nbsp;&nbsp;
+
+00:06:33.680 --> 00:06:40.080
+Anything measured in miles is expensive. And&nbsp;
+if you look at just the infrastructure itself,&nbsp;&nbsp;
+
+00:06:40.080 --> 00:06:46.720
+this is where guyed towers shine. I did a demo in&nbsp;
+a previous video showing just how much structural&nbsp;&nbsp;
+
+00:06:46.720 --> 00:06:53.200
+rigidity you can get out of very thin sections&nbsp;
+of steel when you add guyed supports. Tons of&nbsp;&nbsp;
+
+00:06:53.200 --> 00:06:58.160
+antenna towers are built this way. We use a&nbsp;
+similar strategy with transmission towers,&nbsp;&nbsp;
+
+00:06:58.160 --> 00:07:04.160
+and they come in a few flavors. V towers use&nbsp;
+two legs that diverge from a single foundation&nbsp;&nbsp;
+
+00:07:04.160 --> 00:07:10.960
+upward to support a cross-arm. Portal towers use&nbsp;
+straight legs with two foundations. There are even&nbsp;&nbsp;
+
+00:07:10.960 --> 00:07:17.680
+cross-rope suspension towers that use wire rope&nbsp;
+between the towers to hold up the energized lines.
+
+00:07:17.680 --> 00:07:23.040
+Guyed towers are lighter, they go up quicker, and&nbsp;
+are often less expensive than the alternatives,&nbsp;&nbsp;
+
+00:07:23.040 --> 00:07:28.560
+but you actually don’t see them used very&nbsp;
+often. They’re mostly limited to very remote,&nbsp;&nbsp;
+
+00:07:28.560 --> 00:07:35.440
+unpopulated, flat areas where the main bottleneck&nbsp;
+for construction is transportation. The relatively&nbsp;&nbsp;
+
+00:07:35.440 --> 00:07:40.400
+lightweight tower sections are easier to move,&nbsp;
+even if you have to use a helicopter. The&nbsp;&nbsp;
+
+00:07:40.400 --> 00:07:46.080
+problem is that they take up a lot of space.&nbsp;
+Acquiring the land below a transmission line,&nbsp;&nbsp;
+
+00:07:46.080 --> 00:07:51.120
+called the right-of-way, is one of the&nbsp;
+most expensive and legally complex parts&nbsp;&nbsp;
+
+00:07:51.120 --> 00:07:56.480
+of a transmission project. Of course there are&nbsp;
+a lot of technical and engineering challenges,&nbsp;&nbsp;
+
+00:07:56.480 --> 00:08:02.138
+but the land issues often drive the&nbsp;
+schedule and play a big role in the cost. 
+
+00:08:03.083 --> 00:08:08.777
+Because the anchors for guyed towers have&nbsp;
+to be relatively far away from the tower itself,&nbsp;&nbsp;
+
+00:08:08.777 --> 00:08:14.720
+you just end up with a huge footprint at each&nbsp;
+tower. This is made worse in agricultural areas&nbsp;&nbsp;
+
+00:08:14.720 --> 00:08:21.360
+where the long guys turn cropland into unusable&nbsp;
+space and create a hazard for tractors, combines,&nbsp;&nbsp;
+
+00:08:21.360 --> 00:08:28.320
+and crop dusters. Guyed towers work where land is&nbsp;
+cheap and unused, but we turn to alternatives when&nbsp;&nbsp;
+
+00:08:28.320 --> 00:08:33.920
+we need to minimize the amount of right-of-way&nbsp;
+around a tower, or at least make it more usable.
+
+00:08:33.920 --> 00:08:38.160
+H-frame towers are kind of the next&nbsp;
+step in that direction. They’re simple:&nbsp;&nbsp;
+
+00:08:38.160 --> 00:08:43.440
+just two vertical supports and a cross-arm.&nbsp;
+But they can be made self-supporting so you&nbsp;&nbsp;
+
+00:08:43.440 --> 00:08:48.560
+don’t need the guys, freeing up a big footprint&nbsp;
+around the towers. They’re usually made from&nbsp;&nbsp;
+
+00:08:48.560 --> 00:08:54.240
+wood or tubular steel poles. Since they&nbsp;
+arrange the three phases horizontally,&nbsp;&nbsp;
+
+00:08:54.240 --> 00:08:59.760
+H-frames achieve safe conductor spacing without&nbsp;
+stacking up into the vertical dimension,&nbsp;&nbsp;
+
+00:08:59.760 --> 00:09:04.000
+which is beneficial around airports&nbsp;
+or places with height restrictions.&nbsp;&nbsp;
+
+00:09:04.000 --> 00:09:09.120
+But that does mean they’re wider (compared to&nbsp;
+towers that hold each phase above the others),&nbsp;&nbsp;
+
+00:09:09.120 --> 00:09:14.160
+so they’re still not optimal when it comes to&nbsp;
+the right-of-way below. And the two-legged design&nbsp;&nbsp;
+
+00:09:14.160 --> 00:09:19.440
+isn’t as structurally efficient as it gets&nbsp;
+taller, so H-frames are typically only used&nbsp;&nbsp;
+
+00:09:19.440 --> 00:09:27.360
+for lower voltage transmission lines, like 230 kV&nbsp;
+and below. To go bigger, we often need more legs.
+
+00:09:27.360 --> 00:09:33.440
+If you picture a transmission tower in your head,&nbsp;
+it’s probably a self-supporting lattice tower.&nbsp;&nbsp;
+
+00:09:33.440 --> 00:09:38.960
+They’re pretty much the quintessential pylon.&nbsp;
+That’s because they often strike a better balance&nbsp;&nbsp;
+
+00:09:38.960 --> 00:09:44.240
+between footprint size, construction speed,&nbsp;
+and material efficiency. They’re still pretty&nbsp;&nbsp;
+
+00:09:44.240 --> 00:09:49.200
+lightweight, using a trusswork of small steel&nbsp;
+members. But they’re strong enough to withstand&nbsp;&nbsp;
+
+00:09:49.200 --> 00:09:55.200
+all the forces required without needing guys.&nbsp;
+And they come in a practically endless variety&nbsp;&nbsp;
+
+00:09:55.200 --> 00:10:01.360
+of shapes. For single circuit lines, the phases&nbsp;
+can be spaced horizontally along a cross arm;&nbsp;&nbsp;
+
+00:10:01.360 --> 00:10:07.040
+or they can be held in a triangle on what’s&nbsp;
+often called a delta tower. Many transmission&nbsp;&nbsp;
+
+00:10:07.040 --> 00:10:12.240
+lines carry two circuits, which means&nbsp;
+six energized conductors. Plus almost&nbsp;&nbsp;
+
+00:10:12.240 --> 00:10:17.600
+all transmission towers have one or two&nbsp;
+static lines above the energized lines to&nbsp;&nbsp;
+
+00:10:17.600 --> 00:10:23.040
+intercept lightning strikes and sometimes carry&nbsp;
+fiber optic communications between substations.
+
+00:10:23.040 --> 00:10:29.280
+A lot of the variety in lattice towers just comes&nbsp;
+from the variety of voltages used on the grid. In&nbsp;&nbsp;
+
+00:10:29.280 --> 00:10:34.560
+general, the longer the transmission line, the&nbsp;
+more cost effective it is to step up to higher&nbsp;&nbsp;
+
+00:10:34.560 --> 00:10:40.720
+voltages in order to minimize energy losses.&nbsp;
+When ceramic insulators were more standardized,&nbsp;&nbsp;
+
+00:10:40.720 --> 00:10:47.120
+it was easy to tell the voltage of a line just by&nbsp;
+counting the discs. Multiply the number by 15 and&nbsp;&nbsp;
+
+00:10:47.120 --> 00:10:52.320
+that’s roughly the voltage in kV. It doesn’t&nbsp;
+work that well anymore with the proliferation&nbsp;&nbsp;
+
+00:10:52.320 --> 00:10:57.760
+of polymer and composite materials that don’t&nbsp;
+use standardized discs, but with a trained eye,&nbsp;&nbsp;
+
+00:10:57.760 --> 00:11:02.720
+you can usually figure it out, even without going&nbsp;
+on the internet to look it up. Look at the length&nbsp;&nbsp;
+
+00:11:02.720 --> 00:11:11.680
+of the insulators: 6 feet or 2 meters, that’s&nbsp;
+probably 138 to 230 kV. If it’s a 15-foot rod&nbsp;&nbsp;
+
+00:11:11.680 --> 00:11:17.840
+or longer, that’s probably 500 kV or above.&nbsp;
+You can also look at how many conductors are&nbsp;&nbsp;
+
+00:11:17.840 --> 00:11:24.640
+bundled to form each phase. Single thick wires&nbsp;
+create strong electric fields, power losses,&nbsp;&nbsp;
+
+00:11:24.640 --> 00:11:31.440
+and corona discharge at voltages above around&nbsp;
+200 kV. If there are 2 conductors per phase,&nbsp;&nbsp;
+
+00:11:31.440 --> 00:11:39.600
+it’s probably 230 or 345 kV. If 3 or more,&nbsp;
+you’re probably looking at 500 kV or higher.
+
+00:11:39.600 --> 00:11:44.320
+And just look at the size of the towers.&nbsp;
+They can be absolutely monumental.&nbsp;&nbsp;
+
+00:11:44.320 --> 00:11:49.600
+I think a 500 kilovolt transmission line is&nbsp;
+pretty impressive. I might even be tempted&nbsp;&nbsp;
+
+00:11:49.600 --> 00:11:56.320
+to pull over and take a look if it’s one I&nbsp;
+haven’t seen before. A 765 kilovolt line is,&nbsp;&nbsp;
+
+00:11:56.320 --> 00:12:01.840
+at least in my opinion, a feat on the&nbsp;
+order of our most impressive skyscrapers:&nbsp;&nbsp;
+
+00:12:01.840 --> 00:12:07.280
+maybe not worth flying to go see, but at&nbsp;
+least a few hours on a road trip for a visit.&nbsp;&nbsp;
+
+00:12:07.280 --> 00:12:12.800
+That is an incredible amount of electric&nbsp;
+potential. There aren’t any close to me,&nbsp;&nbsp;
+
+00:12:12.800 --> 00:12:19.440
+but there are a few in North America, particularly&nbsp;
+in the Ohio River Valley, Appalachia, and Quebec.
+
+00:12:19.440 --> 00:12:24.960
+At a quick glance, all the towers along a&nbsp;
+transmission line may look the same, but they’re&nbsp;&nbsp;
+
+00:12:24.960 --> 00:12:31.200
+almost always not. That’s because different parts&nbsp;
+of the line have different structural demands. A&nbsp;&nbsp;
+
+00:12:31.200 --> 00:12:36.880
+tangent or suspension tower is the simplest. This&nbsp;
+is a tower supporting a relatively straight part&nbsp;&nbsp;
+
+00:12:36.880 --> 00:12:42.080
+of the line. The conductors come in and leave&nbsp;
+in the same direction, so the lateral forces are&nbsp;&nbsp;
+
+00:12:42.080 --> 00:12:48.080
+balanced. It’s just weight and wind to withstand,&nbsp;
+so these towers are usually the lightest ones. You&nbsp;&nbsp;
+
+00:12:48.080 --> 00:12:52.480
+can tell them apart from other types because&nbsp;
+the insulators are hanging straight down.
+
+00:12:52.480 --> 00:12:57.680
+Towers get more interesting when they have to&nbsp;
+support lateral loads from the conductors. This&nbsp;&nbsp;
+
+00:12:57.680 --> 00:13:03.360
+can happen when the alignment makes a turn or at&nbsp;
+long crossings like over highways or rivers. It&nbsp;&nbsp;
+
+00:13:03.360 --> 00:13:08.400
+also happens at the end where a transmission line&nbsp;
+terminates. That’s why stronger towers are often&nbsp;&nbsp;
+
+00:13:08.400 --> 00:13:14.240
+called dead-ends. But, besides supporting typical&nbsp;
+lateral loads, they serve one more critical&nbsp;&nbsp;
+
+00:13:14.240 --> 00:13:20.160
+purpose. Let’s look back at a tangent tower. If&nbsp;
+there were a failure along the line, like a break&nbsp;&nbsp;
+
+00:13:20.160 --> 00:13:26.080
+in the conductor, the balance in tension this&nbsp;
+tower depends on would disappear. With unbalanced&nbsp;&nbsp;
+
+00:13:26.080 --> 00:13:31.920
+lateral loads, the tower could fail, potentially&nbsp;
+imposing an even stronger force on the next tower&nbsp;&nbsp;
+
+00:13:31.920 --> 00:13:38.240
+in the line. A single failure could cascade&nbsp;
+into a series of collapses that destroys miles&nbsp;&nbsp;
+
+00:13:38.240 --> 00:13:44.160
+of towers in a matter of minutes or seconds.&nbsp;
+So, dead-end towers are installed at intervals&nbsp;&nbsp;
+
+00:13:44.160 --> 00:13:50.480
+along a line as a sort of structural firewall&nbsp;
+to limit the extent of this kind of cascade.
+
+00:13:50.480 --> 00:13:55.440
+You can often identify dead-ends because&nbsp;
+the insulators have a horizontal component;&nbsp;&nbsp;
+
+00:13:55.440 --> 00:14:00.960
+they are obviously pulling on the conductors&nbsp;
+rather than just suspending them from above.&nbsp;&nbsp;
+
+00:14:00.960 --> 00:14:04.320
+The towers themselves are usually&nbsp;
+made from larger and thicker steel&nbsp;&nbsp;
+
+00:14:04.320 --> 00:14:07.840
+members to support the extra&nbsp;
+load, so if you look closely,&nbsp;&nbsp;
+
+00:14:07.840 --> 00:14:12.720
+you can tell the difference between a tangent&nbsp;
+and dead-end tower from the bulk alone,&nbsp;&nbsp;
+
+00:14:12.720 --> 00:14:18.240
+like a bold font compared to its normal&nbsp;
+weight. But that bulk causes another problem.
+
+00:14:18.240 --> 00:14:24.000
+A lot of the opposition to transmission lines&nbsp;
+these days is just focused on how they look. And,&nbsp;&nbsp;
+
+00:14:24.000 --> 00:14:28.480
+I kind of get it. If you’re not someone&nbsp;
+like me who enjoys peering into the guts&nbsp;&nbsp;
+
+00:14:28.480 --> 00:14:34.400
+of the built environment, these lines can kind&nbsp;
+of clutter up what might otherwise be a pristine&nbsp;&nbsp;
+
+00:14:34.400 --> 00:14:35.779
+view of the countryside. 
+
+00:14:36.982 --> 00:14:39.760
+Personally,&nbsp;
+I like the look of latticed steel,&nbsp;&nbsp;
+
+00:14:39.760 --> 00:14:44.880
+but there is an alternative that many&nbsp;
+people prefer: the tubular monopole.
+
+00:14:44.880 --> 00:14:49.760
+With a single, self-supporting column, I&nbsp;
+guess they are a little sleeker and less&nbsp;&nbsp;
+
+00:14:49.760 --> 00:14:55.200
+industrial-chic. But the benefits aren’t just&nbsp;
+in looks. They also have a tiny footprint,&nbsp;&nbsp;
+
+00:14:55.200 --> 00:15:00.880
+perfect for congested areas where land costs&nbsp;
+or environmental constraints demand as narrow&nbsp;&nbsp;
+
+00:15:00.880 --> 00:15:07.280
+a right-of-way as possible. Also, with a single&nbsp;
+foundation (as opposed to the two for H-frames&nbsp;&nbsp;
+
+00:15:07.280 --> 00:15:12.800
+or four for lattice towers), you have a lot less&nbsp;
+disturbance of the ground during construction.
+
+00:15:12.800 --> 00:15:18.400
+Of course, when you look at the towers, you have&nbsp;
+to pay attention to the conductors they support.&nbsp;&nbsp;
+
+00:15:18.400 --> 00:15:23.200
+Maybe you can see stockbridge dampers that&nbsp;
+mitigate vibrations in the wind. Or you&nbsp;&nbsp;
+
+00:15:23.200 --> 00:15:28.960
+might notice marker balls to make the conductors&nbsp;
+more visible near airports, across water bodies,&nbsp;&nbsp;
+
+00:15:28.960 --> 00:15:34.400
+or other places where hidden wires might cause&nbsp;
+problems at height. You probably can’t tell,&nbsp;&nbsp;
+
+00:15:34.400 --> 00:15:39.760
+just by looking, how the conductors are made&nbsp;
+up. But there is a ton of engineering that goes&nbsp;&nbsp;
+
+00:15:39.760 --> 00:15:45.840
+into it. In fact, there are so many choices in&nbsp;
+size, stranding, and materials that the industry&nbsp;&nbsp;
+
+00:15:45.840 --> 00:15:51.440
+has developed codenames for most types of&nbsp;
+overhead cables. Aluminum conductors with&nbsp;&nbsp;
+
+00:15:51.440 --> 00:15:58.080
+steel reinforcing cables have bird nicknames like&nbsp;
+penguin, hawk, or drake. All-aluminum wires are&nbsp;&nbsp;
+
+00:15:58.080 --> 00:16:04.080
+usually flowers or insects. And all-aluminum&nbsp;
+alloy conductors are named after cities.
+
+00:16:04.080 --> 00:16:09.200
+Usually, when we talk about the capacity&nbsp;
+of the grid, we focus on the generation:&nbsp;&nbsp;
+
+00:16:09.200 --> 00:16:16.080
+how many power plants, solar farms, and wind&nbsp;
+turbines make up the portfolio of power we use. In&nbsp;&nbsp;
+
+00:16:16.080 --> 00:16:22.240
+many parts of the world though, transmission lines&nbsp;
+are the main constraint to increasing capacity of&nbsp;&nbsp;
+
+00:16:22.240 --> 00:16:29.040
+the grid. We can generate the electricity, but we&nbsp;
+struggle to deliver it where it’s needed. That’s&nbsp;&nbsp;
+
+00:16:29.040 --> 00:16:35.040
+partly because transmission projects are expensive&nbsp;
+and controversial. People don’t love having these&nbsp;&nbsp;
+
+00:16:35.040 --> 00:16:41.360
+conspicuous, obtrusive extension cords stretched&nbsp;
+across the sky. And because the rights-of-way&nbsp;&nbsp;
+
+00:16:41.360 --> 00:16:46.000
+have to be cleared of trees to prevent short&nbsp;
+circuits, they can have major environmental&nbsp;&nbsp;
+
+00:16:46.000 --> 00:16:52.160
+impacts as well. So why don’t we just send&nbsp;
+more power through the ones we already have?
+
+00:16:52.160 --> 00:16:58.480
+The maximum current rating of a transmission line&nbsp;
+is an interesting thing, at least it is to me.&nbsp;&nbsp;
+
+00:16:58.480 --> 00:17:04.080
+I usually think of a power or current rating&nbsp;
+to be some hidden limit that was meticulously&nbsp;&nbsp;
+
+00:17:04.080 --> 00:17:09.440
+calculated or tested for a particular&nbsp;
+device. For transmission line conductors,&nbsp;&nbsp;
+
+00:17:09.440 --> 00:17:14.240
+it’s a lot simpler than that. Even though&nbsp;
+they usually look ‘saggy’, transmission&nbsp;&nbsp;
+
+00:17:14.240 --> 00:17:19.120
+lines are under quite a bit of tension. Like&nbsp;
+all metals, when they get hot, they expand,&nbsp;&nbsp;
+
+00:17:19.120 --> 00:17:26.080
+and they sag even more. So, the current limit is&nbsp;
+really just how hot they can get before they sag&nbsp;&nbsp;
+
+00:17:26.080 --> 00:17:31.360
+down too low to maintain adequate clearance&nbsp;
+from the trees and the ground. Of course,&nbsp;&nbsp;
+
+00:17:31.360 --> 00:17:36.800
+with more current you get more heat. But&nbsp;
+because these lines are just out in the open,&nbsp;&nbsp;
+
+00:17:36.800 --> 00:17:42.320
+their rating can also be a function of the&nbsp;
+weather like sunlight and wind speed. In fact,&nbsp;&nbsp;
+
+00:17:42.320 --> 00:17:47.680
+many transmission lines in the US don’t&nbsp;
+just have a single static number as the&nbsp;&nbsp;
+
+00:17:47.680 --> 00:17:54.160
+current rating but instead use forecasted or&nbsp;
+real-time measurements of ambient conditions to&nbsp;&nbsp;
+
+00:17:54.160 --> 00:18:00.640
+dynamically update the maximum allowable current&nbsp;
+on the lines. That allows us to take advantage&nbsp;&nbsp;
+
+00:18:00.640 --> 00:18:06.800
+of previously unused capacity when ambient&nbsp;
+conditions allow. But because the current&nbsp;&nbsp;
+
+00:18:06.800 --> 00:18:13.200
+rating is really just a function of how much&nbsp;
+the lines sag, what if we just reduce the sag?
+
+00:18:13.200 --> 00:18:17.840
+You could do it by simply increasing&nbsp;
+the tension on the lines, pulling them&nbsp;&nbsp;
+
+00:18:17.840 --> 00:18:22.720
+tauter. I won’t go into the details of&nbsp;
+catenary engineering, but put simply,&nbsp;&nbsp;
+
+00:18:22.720 --> 00:18:28.960
+reducing the sag by half requires double the&nbsp;
+tension. It’s an exponential relationship.&nbsp;&nbsp;
+
+00:18:28.960 --> 00:18:33.920
+Pretty quickly you reach a point where the&nbsp;
+additional tension exceeds the strength of the&nbsp;&nbsp;
+
+00:18:33.920 --> 00:18:38.560
+conductor. Of course, you could use a stronger&nbsp;
+conductor, but that would make it heavier,&nbsp;&nbsp;
+
+00:18:38.560 --> 00:18:42.480
+and then you’re back to where you&nbsp;
+started. But there is another way.
+
+00:18:42.480 --> 00:18:46.080
+Turns out that you can put a lot&nbsp;
+more current through an existing&nbsp;&nbsp;
+
+00:18:46.080 --> 00:18:51.040
+transmission line just by changing out&nbsp;
+conductors to more advanced materials,&nbsp;&nbsp;
+
+00:18:51.040 --> 00:18:58.000
+like those that include ceramics or carbon fiber,&nbsp;
+so they expand less with temperature. This idea is&nbsp;&nbsp;
+
+00:18:58.000 --> 00:19:03.600
+called reconductoring. Because the towers have&nbsp;
+already been built, the right-of-way acquired,&nbsp;&nbsp;
+
+00:19:03.600 --> 00:19:08.640
+and the permitting process completed,&nbsp;
+reconductoring can significantly increase&nbsp;&nbsp;
+
+00:19:08.640 --> 00:19:13.760
+transmission capacity for a much lower&nbsp;
+cost than building a brand new line.
+
+00:19:13.760 --> 00:19:18.640
+It’s easy to think of the grid as kind&nbsp;
+of a static machine; once it’s built out,&nbsp;&nbsp;
+
+00:19:18.640 --> 00:19:24.560
+it just works, and that’s the end of it. But&nbsp;
+reconductoring is only one of the many examples&nbsp;&nbsp;
+
+00:19:24.560 --> 00:19:30.720
+of how we just keep innovating, making it easier&nbsp;
+to balance the factors that drive these projects.&nbsp;&nbsp;
+
+00:19:30.720 --> 00:19:36.320
+With so many constraints in play, it’s almost&nbsp;
+impossible to put anything into a category on&nbsp;&nbsp;
+
+00:19:36.320 --> 00:19:42.560
+the grid. There’s so much variety. I always&nbsp;
+pay attention to electrical infrastructure,&nbsp;&nbsp;
+
+00:19:42.560 --> 00:19:47.920
+both at home and when I’m somewhere new,&nbsp;
+trying to puzzle out why the engineers made&nbsp;&nbsp;
+
+00:19:47.920 --> 00:19:53.520
+the decisions they did. I love the electrical&nbsp;
+grid; I think it’s worth appreciating. And&nbsp;&nbsp;
+
+00:19:53.520 --> 00:19:58.015
+I hope learning a bit more about how it’s&nbsp;
+put together makes you feel the same way.
+
+00:19:58.960 --> 00:20:05.360
+One of the biggest challenges with transmission&nbsp;
+line rights-of-way is vegetation. Trees contacting&nbsp;&nbsp;
+
+00:20:05.360 --> 00:20:11.040
+lines is a primary cause of outages, and some of&nbsp;
+the biggest blackouts in history happened this&nbsp;&nbsp;
+
+00:20:11.040 --> 00:20:16.000
+way. The simplest solution is to clearcut the&nbsp;
+right-of-way to make sure there are no trees,&nbsp;&nbsp;
+
+00:20:16.000 --> 00:20:20.560
+but that obviously comes with some&nbsp;
+environmental impacts: bisecting&nbsp;&nbsp;
+
+00:20:20.560 --> 00:20:24.880
+forests and reducing biodiversity.&nbsp;
+There is another option, though,&nbsp;&nbsp;
+
+00:20:24.880 --> 00:20:30.400
+that can actually improve connectivity&nbsp;
+not just for power but for wildlife too.&nbsp;&nbsp;
+
+00:20:30.400 --> 00:20:36.480
+And my friends at Planet Wild did a mission&nbsp;
+doing exactly that. They rewilded the empty&nbsp;&nbsp;
+
+00:20:36.480 --> 00:20:42.000
+space below transmission lines to improve&nbsp;
+biodiversity and create an insect highway.
+
+00:20:42.000 --> 00:20:47.120
+If you’ve never heard of today’s sponsor, Planet&nbsp;
+Wild is a not-for-profit organization focused&nbsp;&nbsp;
+
+00:20:47.120 --> 00:20:52.880
+on environmental restoration, but the special&nbsp;
+thing is you’re along for the ride. Every month,&nbsp;&nbsp;
+
+00:20:52.880 --> 00:20:59.440
+their community of over 25,000 members funds a&nbsp;
+mission related to protecting endangered species,&nbsp;&nbsp;
+
+00:20:59.440 --> 00:21:04.400
+oceans, or forests. It’s like crowdfunding&nbsp;
+for nature. Then they produce a video&nbsp;&nbsp;
+
+00:21:04.400 --> 00:21:09.440
+and release it on YouTube so you can see&nbsp;
+what your contributions actually achieve.&nbsp;&nbsp;
+
+00:21:09.440 --> 00:21:14.720
+They’re one of my favorite partners. With Planet&nbsp;
+Wild, I feel much more like part of the group,&nbsp;&nbsp;
+
+00:21:14.720 --> 00:21:19.440
+and I look forward to the monthly videos&nbsp;
+when I get to see how my contributions are&nbsp;&nbsp;
+
+00:21:19.440 --> 00:21:23.920
+doing something positive. It’s why I have&nbsp;
+been a member for longer than a year now.
+
+00:21:23.920 --> 00:21:29.200
+They do a lot of infrastructure-related missions&nbsp;
+like the pilot project rewilding a transmission&nbsp;&nbsp;
+
+00:21:29.200 --> 00:21:34.960
+line in Switzerland, converting it from a barren&nbsp;
+stripe on the landscape to a biodiverse insect&nbsp;&nbsp;
+
+00:21:34.960 --> 00:21:40.240
+highway. Case studies like this could eventually&nbsp;
+become the gold standard for thousands of miles&nbsp;&nbsp;
+
+00:21:40.240 --> 00:21:44.720
+of right-of-way because Planet Wild’s&nbsp;
+members stepped up to make it happen.
+
+00:21:44.720 --> 00:21:48.960
+If you’ve been looking for a neat way to&nbsp;
+give back, I think Planet Wild is a very&nbsp;&nbsp;
+
+00:21:48.960 --> 00:21:53.600
+cool way to do it. And to prove it,&nbsp;
+for the first 100 people who sign up,&nbsp;&nbsp;
+
+00:21:53.600 --> 00:21:58.960
+I’ll cover your first month. Just scan the QR code&nbsp;
+or click the link in the description and use my&nbsp;&nbsp;
+
+00:21:58.960 --> 00:22:05.040
+code PRACTICAL11 to get your first month free. You&nbsp;
+can give whatever amount that feels right to you.&nbsp;&nbsp;
+
+00:22:05.040 --> 00:22:09.600
+Check out some of their missions, like the&nbsp;
+transmission line rewilding video linked below,&nbsp;&nbsp;
+
+00:22:09.600 --> 00:22:14.066
+and I hope you’ll consider joining. Thank you&nbsp;
+for watching, and let me know what you think.
+

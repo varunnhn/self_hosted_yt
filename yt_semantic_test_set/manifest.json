@@ -1,0 +1,162 @@
+[
+  {
+    "topic": "01_power_pressure_meanings",
+    "expected_title": "Power is not energy: why the difference matters",
+    "expected_channel": "Technology Connections",
+    "matched_title": "Power is not energy: why the difference matters",
+    "matched_channel": "Technology Connections",
+    "video_id": "OOK5xkFijPc",
+    "duration": 3141,
+    "url": "https://www.youtube.com/watch?v=OOK5xkFijPc"
+  },
+  {
+    "topic": "01_power_pressure_meanings",
+    "expected_title": "The Hidden Engineering of Pressure Regulators",
+    "expected_channel": "Practical Engineering",
+    "matched_title": "The Hidden Engineering of Pressure Regulators",
+    "matched_channel": "Practical Engineering",
+    "video_id": "5_B1Mq02wcI",
+    "duration": 994,
+    "url": "https://www.youtube.com/watch?v=5_B1Mq02wcI"
+  },
+  {
+    "topic": "01_power_pressure_meanings",
+    "expected_title": "Why Are There So Many Different Transmission Towers?",
+    "expected_channel": "Practical Engineering",
+    "matched_title": "Why Are There So Many Different Transmission Towers?",
+    "matched_channel": "Practical Engineering",
+    "video_id": "rj-G_gmFWtE",
+    "duration": 1357,
+    "url": "https://www.youtube.com/watch?v=rj-G_gmFWtE"
+  },
+  {
+    "topic": "01_power_pressure_meanings",
+    "expected_title": "Alkaline batteries are obsolete \u2014 but not for the reason you'd think",
+    "expected_channel": "Technology Connections",
+    "matched_title": "Alkaline batteries are obsolete \u2014 but not for the reason you'd think",
+    "matched_channel": "Technology Connections",
+    "video_id": "I1rlK3BKmyA",
+    "duration": 1818,
+    "url": "https://www.youtube.com/watch?v=I1rlK3BKmyA"
+  },
+  {
+    "topic": "02_counterintuitive_traps",
+    "expected_title": "The medical test paradox, and redesigning Bayes' rule",
+    "expected_channel": "3Blue1Brown",
+    "matched_title": "The medical test paradox, and redesigning Bayes' rule",
+    "matched_channel": "3Blue1Brown",
+    "video_id": "lG4VkPoG3ko",
+    "duration": 1273,
+    "url": "https://www.youtube.com/watch?v=lG4VkPoG3ko"
+  },
+  {
+    "topic": "02_counterintuitive_traps",
+    "expected_title": "This mechanism shrinks when pulled",
+    "expected_channel": "Veritasium",
+    "matched_title": "This mechanism shrinks when pulled (Veritasium) | REACTION",
+    "matched_channel": "Ricky Life",
+    "video_id": "QjOfAlIuiiE",
+    "duration": 1323,
+    "url": "https://www.youtube.com/watch?v=QjOfAlIuiiE"
+  },
+  {
+    "topic": "02_counterintuitive_traps",
+    "expected_title": "The quick proof of Bayes' theorem",
+    "expected_channel": "3Blue1Brown",
+    "matched_title": "The quick proof of Bayes' theorem",
+    "matched_channel": "3Blue1Brown",
+    "video_id": "U_85TaXbeIo",
+    "duration": 227,
+    "url": "https://www.youtube.com/watch?v=U_85TaXbeIo"
+  },
+  {
+    "topic": "02_counterintuitive_traps",
+    "expected_title": "The Biggest Misconception in Physics",
+    "expected_channel": "Veritasium",
+    "matched_title": "The Biggest Misconception in Physics",
+    "matched_channel": "Veritasium",
+    "video_id": "lcjdwSY2AzM",
+    "duration": 1659,
+    "url": "https://www.youtube.com/watch?v=lcjdwSY2AzM"
+  },
+  {
+    "topic": "03_psychology_social_friction",
+    "expected_title": "Loneliness",
+    "expected_channel": "Kurzgesagt",
+    "matched_title": "Loneliness",
+    "matched_channel": "Kurzgesagt \u2013 In a Nutshell",
+    "video_id": "n3Xv_g3g-mA",
+    "duration": 786,
+    "url": "https://www.youtube.com/watch?v=n3Xv_g3g-mA"
+  },
+  {
+    "topic": "03_psychology_social_friction",
+    "expected_title": "Tired of Doomscrolling?",
+    "expected_channel": "Kurzgesagt",
+    "matched_title": "Tired of Doomscrolling?",
+    "matched_channel": "Kurzgesagt \u2013 In a Nutshell",
+    "video_id": "c1nYtX-NUsc",
+    "duration": 553,
+    "url": "https://www.youtube.com/watch?v=c1nYtX-NUsc"
+  },
+  {
+    "topic": "03_psychology_social_friction",
+    "expected_title": "An Antidote to Dissatisfaction",
+    "expected_channel": "Kurzgesagt",
+    "matched_title": "An Antidote to Dissatisfaction",
+    "matched_channel": "Kurzgesagt \u2013 In a Nutshell",
+    "video_id": "WPPPFqsECz0",
+    "duration": 601,
+    "url": "https://www.youtube.com/watch?v=WPPPFqsECz0"
+  },
+  {
+    "topic": "03_psychology_social_friction",
+    "expected_title": "What Is Intelligence? Where Does it Begin?",
+    "expected_channel": "Kurzgesagt",
+    "matched_title": "What Is Intelligence? Where Does it Begin?",
+    "matched_channel": "Kurzgesagt \u2013 In a Nutshell",
+    "video_id": "ck4RGeoHFko",
+    "duration": 585,
+    "url": "https://www.youtube.com/watch?v=ck4RGeoHFko"
+  },
+  {
+    "topic": "04_legacy_media_quirks",
+    "expected_title": "Dot matrix printers could print in full color. Sort of.",
+    "expected_channel": "Technology Connections",
+    "matched_title": "Dot matrix printers could print in full color. Sort of.",
+    "matched_channel": "Technology Connections",
+    "video_id": "0r6DrlY6Yqw",
+    "duration": 1398,
+    "url": "https://www.youtube.com/watch?v=0r6DrlY6Yqw"
+  },
+  {
+    "topic": "04_legacy_media_quirks",
+    "expected_title": "This cassette player is built into an 8-track cartridge",
+    "expected_channel": "Technology Connections",
+    "matched_title": "This cassette player is built into an 8-track cartridge",
+    "matched_channel": "Technology Connections",
+    "video_id": "8I4Jc-WLsrs",
+    "duration": 1648,
+    "url": "https://www.youtube.com/watch?v=8I4Jc-WLsrs"
+  },
+  {
+    "topic": "04_legacy_media_quirks",
+    "expected_title": "VHS-C: a lazy idea that's also perfect",
+    "expected_channel": "Technology Connections",
+    "matched_title": "VHS-C: a lazy idea that's also perfect",
+    "matched_channel": "Technology Connections",
+    "video_id": "HFYWHeBhYbM",
+    "duration": 1956,
+    "url": "https://www.youtube.com/watch?v=HFYWHeBhYbM"
+  },
+  {
+    "topic": "04_legacy_media_quirks",
+    "expected_title": "Video projectors used to be ridiculously cool",
+    "expected_channel": "Technology Connections",
+    "matched_title": "Video projectors used to be ridiculously cool",
+    "matched_channel": "Technology Connections",
+    "video_id": "ms8uu0zeU88",
+    "duration": 2080,
+    "url": "https://www.youtube.com/watch?v=ms8uu0zeU88"
+  }
+]

@@ -1,0 +1,1082 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.160 --> 00:00:05.149
+Did you know that some dot matrix printers could&nbsp;print in color?
+
+00:00:05.149 --> 00:00:07.947
+Hello and welcome to No Effort November,
+
+00:00:07.947 --> 00:00:12.350
+a series of videos for the month of&nbsp;
+November where no effort is made.
+
+00:00:12.350 --> 00:00:15.345
+And this time I mean it.
+
+00:00:15.345 --> 00:00:18.895
+So, this is an Apple ImageWriter II.
+
+00:00:18.895 --> 00:00:24.832
+It's&nbsp;a relatively basic dot matrix printer 
+which first hit the market in 1985.
+
+00:00:24.832 --> 00:00:28.339
+Like all early printing&nbsp;technologies 
+meant for use with computers,
+
+00:00:28.339 --> 00:00:31.928
+it works on the same basic principle as&nbsp;a typewriter.
+
+00:00:31.928 --> 00:00:36.325
+You stick a fabric ribbon 
+soaked in ink in front of a piece of paper,
+
+00:00:36.325 --> 00:00:38.691
+then whack that ribbon with a piece of metal,
+
+00:00:38.691 --> 00:00:43.178
+and some of the ink from the ribbon will end up&nbsp;transferred onto the paper.
+
+00:00:43.178 --> 00:00:48.112
+But rather than use a whole bunch of intricately shaped pieces of metal&nbsp;with tiny letters on them,
+
+00:00:48.112 --> 00:00:54.021
+it uses just nine tiny pieces of metal which are arranged in a vertical&nbsp;
+line.
+
+00:00:54.021 --> 00:01:00.685
+Those pieces of metal are simple pins, each of which can be moved forward with the help&nbsp;of a solenoid.
+
+00:01:00.685 --> 00:01:05.145
+When an individual solenoid fires, the pin pops out, strikes the ribbon,
+
+00:01:05.145 --> 00:01:08.516
+and produces&nbsp;a dot on the paper.
+
+00:01:08.516 --> 00:01:11.382
+Now, we only have nine dots to play with.
+
+00:01:11.382 --> 00:01:18.050
+And being that they're arranged in&nbsp;
+a short vertical line, that wouldn't seem to be all that useful.
+
+00:01:18.050 --> 00:01:24.395
+But if we introduce another&nbsp;
+dimension of movement via sliding the mechanism holding those pins left and right,
+
+00:01:24.395 --> 00:01:26.856
+we can create a&nbsp;grid of dots.
+
+00:01:26.856 --> 00:01:30.220
+One might call it a matrix of dots.
+
+00:01:30.220 --> 00:01:34.226
+And by precisely controlling when each of the nine&nbsp;pins strikes the paper
+
+00:01:34.226 --> 00:01:37.113
+as the print head moves laterally across it,
+
+00:01:37.113 --> 00:01:43.017
+the printer can mechanically&nbsp;
+create a grid of pixels which can render basic text.
+
+00:01:43.017 --> 00:01:48.796
+The rapid firing of those pins is what gives&nbsp;
+dot matrix printers their distinctive sound.
+
+00:01:48.796 --> 00:01:54.011
+And as you can see, they could be reasonably fast&nbsp;
+at printing text.
+
+00:01:54.011 --> 00:01:58.435
+However, the text doesn't look super great.
+
+00:01:58.435 --> 00:02:01.937
+Each line of text is only 9 pixels&nbsp;tall.
+
+00:02:01.937 --> 00:02:04.520
+So what we're seeing is basically the same sort of text
+
+00:02:04.520 --> 00:02:09.454
+that one of those little liquid&nbsp;crystal displays 
+that people use with Arduino projects can pull off.
+
+00:02:09.455 --> 00:02:11.496
+You know, one of these.
+
+00:02:11.496 --> 00:02:17.445
+But the printer isn’t limited to the little 5 X 7 pixel boxes that this display is.
+
+00:02:17.445 --> 00:02:22.516
+It can put its 9 vertical pixels to use across the entire width of the page,
+
+00:02:22.516 --> 00:02:25.034
+allowing for much more flexibility.
+
+00:02:25.236 --> 00:02:28.757
+But&nbsp;that flexibility was a double-edged sword.
+
+00:02:28.757 --> 00:02:34.318
+This text doesn't look so great because, well, it's&nbsp;made of dots
+
+00:02:34.318 --> 00:02:37.211
+and those dots are big and easy to see.
+
+00:02:37.211 --> 00:02:42.917
+For those who wanted their computer-printed&nbsp;documents to look as good as what came out of an actual typewriter,
+
+00:02:42.917 --> 00:02:48.753
+they'd need to connect their&nbsp;computer to either a typewriter which could be modified to speak directly to a computer,
+
+00:02:48.753 --> 00:02:50.935
+like&nbsp;the IBM Selectric models,
+
+00:02:50.935 --> 00:02:54.941
+a teletype (those are the things that news bulletins got&nbsp;
+spat out from),
+
+00:02:54.941 --> 00:03:03.019
+or later a daisy wheel printer, which can broadly be understood as a kind of&nbsp;typewriter but without a keyboard.
+
+00:03:03.019 --> 00:03:09.943
+That is not an exhaustive list, but those technologies could&nbsp;
+produce what was then known as letter quality type.
+
+00:03:09.943 --> 00:03:12.964
+Dot matrix printers could not do that.
+
+00:03:12.964 --> 00:03:17.899
+But with a matrix of dots, we can do much more than plain text.
+
+00:03:17.899 --> 00:03:20.124
+We can do fonts!
+
+00:03:20.124 --> 00:03:22.506
+Like the fancy,&nbsp;stuffy business ones
+
+00:03:22.506 --> 00:03:25.421
+and the less fancy ones, too.
+
+00:03:25.421 --> 00:03:28.377
+"How about a chart?" he asked Helvetically.
+
+00:03:28.377 --> 00:03:35.653
+While it takes&nbsp;an awful long while to print, and the quality still isn't great because it's made of rather large&nbsp;dots,
+
+00:03:35.653 --> 00:03:39.270
+a dot matrix printer could produce literally anything.
+
+00:03:39.270 --> 00:03:44.958
+Not just text in different fonts or&nbsp;
+even entirely different languages, but graphics, too.
+
+00:03:44.958 --> 00:03:50.634
+And by shifting the paper up by just 
+half&nbsp;the width of each dot between passes,
+
+00:03:50.634 --> 00:03:57.011
+the printer could kind of double its vertical resolution&nbsp;and produce near letter quality print.
+
+00:03:57.011 --> 00:03:59.695
+It's still not genuinely letter quality.
+
+00:03:59.695 --> 00:04:03.881
+It was literally rough around the edges, but it was decent.
+
+00:04:03.881 --> 00:04:08.968
+And because the print head of&nbsp;
+this thing is just nine solenoids and some pins,
+
+00:04:08.968 --> 00:04:14.888
+they were relatively inexpensive to produce&nbsp;
+and became a staple of early home computing.
+
+00:04:14.888 --> 00:04:19.623
+And I should note, 
+you can still buy brand new&nbsp;dot matrix printers!
+
+00:04:19.623 --> 00:04:24.978
+They aren't dead because they have 
+a few unique advantages even to this&nbsp;day.
+
+00:04:24.978 --> 00:04:31.200
+Their printing cost is basically as low as it gets 
+because a ribbon cartridge can last&nbsp;ages
+
+00:04:31.200 --> 00:04:35.536
+and can even be reinked manually if you're so inclined.
+
+00:04:35.536 --> 00:04:40.318
+For situations where you need a live&nbsp;
+up-to-date printed record of what's going on,
+
+00:04:40.318 --> 00:04:44.310
+like say a passenger manifest for a flight&nbsp;that's about to board,
+
+00:04:44.310 --> 00:04:46.382
+these can make a lot of sense.
+
+00:04:46.382 --> 00:04:50.234
+And because they print onto the page via&nbsp;mechanical impact,
+
+00:04:50.234 --> 00:04:54.734
+they can be useful for printing onto self-duplicating carbon copy forms.
+
+00:04:54.734 --> 00:04:57.076
+Those are&nbsp;not quite dead yet,
+
+00:04:57.076 --> 00:05:00.232
+though technically they're not carbon copies any longer.
+
+00:05:00.232 --> 00:05:01.690
+But I digress.
+
+00:05:01.690 --> 00:05:08.133
+Anyway,&nbsp;because these things are really just a 9-bit typewriter that can type really fast...
+
+00:05:08.133 --> 00:05:09.562
+and loud,
+
+00:05:09.562 --> 00:05:14.984
+you shouldn't be surprised that it's possible to borrow other things from the world of typewriters.
+
+00:05:14.984 --> 00:05:17.602
+Watch closely as you power this thing on.
+
+00:05:17.747 --> 00:05:21.169
+[various 1980s motor servo noises]
+
+00:05:21.169 --> 00:05:24.073
+Did you notice what it did with the ribbon&nbsp;cartridge?
+
+00:05:24.073 --> 00:05:28.201
+It did a little dance there where it moved it down and then back up.
+
+00:05:28.201 --> 00:05:29.963
+Why&nbsp;would it do that?
+
+00:05:29.963 --> 00:05:34.064
+Well, take a look at this typewriter ribbon.
+
+00:05:34.064 --> 00:05:37.538
+Half of it is black,&nbsp;but the other half is red.
+
+00:05:37.538 --> 00:05:43.086
+Back in the day, it was very common for 
+typewriters to be able&nbsp;to type in two colors.
+
+00:05:43.086 --> 00:05:46.722
+You would select which color you wanted 
+using a little dial or toggle,
+
+00:05:46.722 --> 00:05:53.197
+and that would change how far up the typewriter would lift the ribbon as the type bars came up&nbsp;to strike it.
+
+00:05:53.197 --> 00:05:55.115
+These black and red ribbons were
+
+00:05:55.200 --> 00:05:59.359
+particularly useful for accounting documents&nbsp;
+and were quite common.
+
+00:05:59.359 --> 00:06:03.731
+But what if we put more than two colors onto the same ribbon?
+
+00:06:03.731 --> 00:06:08.465
+What if we&nbsp;did, say, black, yellow, cyan, and magenta?
+
+00:06:08.465 --> 00:06:11.305
+Oh, you mean like this?
+
+00:06:11.305 --> 00:06:16.888
+Yep. This is a color ribbon&nbsp;cartridge 
+for dot matrix printers like this.
+
+00:06:16.888 --> 00:06:22.237
+That little dance it does with the ribbon cartridge is&nbsp;what allows it to select which of the four color stripes
+
+00:06:22.237 --> 00:06:24.924
+its nine-pin print head will strike.
+
+00:06:24.924 --> 00:06:27.503
+And with the right drivers and the right software,
+
+00:06:27.503 --> 00:06:31.160
+the printer can produce full color graphics.
+
+00:06:31.160 --> 00:06:35.181
+Just...&nbsp;very slowly and very badly.
+
+00:06:35.181 --> 00:06:38.652
+I've been wanting to make this video for many years now.
+
+00:06:38.652 --> 00:06:41.819
+I found this&nbsp;printer in a 
+thrift store way back when I was in high school.
+
+00:06:41.819 --> 00:06:47.823
+And when I read up on it, as I always&nbsp;do, 
+and discovered color ribbon cartridges were an option for it,
+
+00:06:47.823 --> 00:06:49.880
+my mind was blown!
+
+00:06:49.880 --> 00:06:53.346
+I had no&nbsp;idea that was ever a thing.
+
+00:06:53.346 --> 00:06:56.950
+Now, I don't want to oversell it as incredibly rare or anything.
+
+00:06:56.950 --> 00:07:01.346
+A good deal of dot matrix printer models were made over the years which could do this,
+
+00:07:01.346 --> 00:07:04.194
+but I had&nbsp;never seen it in action.
+
+00:07:04.194 --> 00:07:10.162
+And for the longest time, these ribbon cartridges were unobtanium, because&nbsp;of course they were.
+
+00:07:10.162 --> 00:07:13.139
+What few had survived were likely to have dried out,
+
+00:07:13.139 --> 00:07:17.460
+and good luck reinking&nbsp;one of these without ruining it.
+
+00:07:17.460 --> 00:07:23.882
+But thanks to a post by Steve of Mac84 which floated my way,&nbsp;
+I found out a new production run had occurred
+
+00:07:23.882 --> 00:07:28.371
+and immediately bought some of these ribbons so I&nbsp;
+could play around with this thing.
+
+00:07:28.371 --> 00:07:29.933
+Thanks, Steve!
+
+00:07:29.933 --> 00:07:33.865
+Now, when this printer hit the market&nbsp;in 1985,
+
+00:07:33.865 --> 00:07:39.264
+the Macintosh barely existed and it didn't support color yet.
+
+00:07:39.264 --> 00:07:44.437
+Well, it kind of&nbsp;did, 
+but the actual operating system interface was black and white
+
+00:07:44.437 --> 00:07:48.894
+until the Macintosh II was released&nbsp;in 1987.
+
+00:07:48.894 --> 00:07:52.103
+Which puts this in kind of a weird spot.
+
+00:07:52.103 --> 00:07:57.234
+This thing came out basically right at the&nbsp;
+beginning of the desktop publishing movement.
+
+00:07:57.234 --> 00:08:04.084
+But the only system which could realistically make&nbsp;
+use of its color capabilities was the Apple II.
+
+00:08:04.160 --> 00:08:08.265
+Which, you know, was the Apple II.
+
+00:08:08.265 --> 00:08:12.207
+So officially its&nbsp;color capabilities are extremely limited.
+
+00:08:12.207 --> 00:08:19.910
+In fact, I'm pretty sure this isn't actually cyan and&nbsp;
+magenta ink, but instead simply red and blue.
+
+00:08:19.910 --> 00:08:25.651
+Just about the only things they expected you to&nbsp;print in color were like bar charts and stuff
+
+00:08:25.651 --> 00:08:30.393
+where the simple seven color palette of 
+black,&nbsp;yellow, orange, red, purple, blue, and green
+
+00:08:30.393 --> 00:08:32.567
+could be visually useful.
+
+00:08:32.567 --> 00:08:38.329
+And the delightful headaches&nbsp;
+which were getting this Macintosh from 1995
+
+00:08:38.329 --> 00:08:44.244
+to print in color on this thing is, 
+I believe, pretty&nbsp;solid evidence of that.
+
+00:08:44.244 --> 00:08:51.391
+You see, this machine and the ImageWriter II, 
+believe it or not, were on&nbsp;sale at the same time.
+
+00:08:51.391 --> 00:08:55.994
+Apple just kept on selling these all the way through 1996.
+
+00:08:55.994 --> 00:09:01.910
+And yet, although&nbsp;a driver for the 
+ImageWriter II was pre-installed on this machine,
+
+00:09:01.910 --> 00:09:05.006
+it would not print in color.
+
+00:09:05.006 --> 00:09:10.283
+Now, in truth, this machine got upgraded 
+to Mac OS 8 at some point in its life.
+
+00:09:10.283 --> 00:09:16.259
+So, it could be&nbsp;the driver included with 
+System 7 actually could manage color printing natively.
+
+00:09:16.259 --> 00:09:22.796
+But in its current&nbsp;state, it simply isn't aware 
+that the ImageWriter II is capable of color printing.
+
+00:09:22.796 --> 00:09:28.155
+Even with the&nbsp;color ribbon installed, 
+it would only print in black and white.
+
+00:09:28.155 --> 00:09:33.306
+But back in the day, some clever&nbsp;
+folks wrote a little driver called MacPalette II
+
+00:09:33.306 --> 00:09:43.388
+which would allow for a "modern" Mac like this to&nbsp;control this printer and print any sort of images or graphics in full color.
+
+00:09:43.388 --> 00:09:46.142
+Once I got my hands on&nbsp;an archived copy of it
+
+00:09:46.142 --> 00:09:52.038
+and got it onto this thing, which was a fun exercise 
+since I can't find my USB&nbsp;floppy drive right now -
+
+00:09:52.038 --> 00:09:53.999
+several CDs were burned for this -
+
+00:09:53.999 --> 00:09:59.431
+and I'm really just a noob with old 
+Macs&nbsp;like this and it took me way too long to realize
+
+00:09:59.431 --> 00:10:03.055
+the file was compressed and needed expanding...
+
+00:10:03.055 --> 00:10:07.929
+Well, finally this computer understood 
+what to do with this here ribbon cartridge.
+
+00:10:07.929 --> 00:10:11.498
+And after a&nbsp;quick test 
+with some Word Art, because of course,
+
+00:10:11.498 --> 00:10:19.369
+I immediately wanted to get some full color images&nbsp;onto this thing and print them out just to see what this thing could do.
+
+00:10:19.369 --> 00:10:22.757
+This turned into quite&nbsp;an annoying task.
+
+00:10:22.757 --> 00:10:29.226
+Mac OS 8 is from 1997 
+and it has no built-in way to display image files.
+
+00:10:29.226 --> 00:10:35.406
+While&nbsp;this has Microsoft Office 98 installed on it, 
+which can import JPEGs and PNGs,
+
+00:10:35.406 --> 00:10:39.500
+well, the machine&nbsp;has a whole 40 megabytes of RAM to play with
+
+00:10:39.500 --> 00:10:43.983
+and was constantly telling me it was running&nbsp;out of memory to import a single image,
+
+00:10:43.983 --> 00:10:48.480
+even after I had compressed them to well less than a&nbsp;megabyte.
+
+00:10:48.480 --> 00:10:50.660
+This was just quite a faff.
+
+00:10:50.660 --> 00:10:55.896
+But eventually, I got this dinosaur 
+to print out some full&nbsp;color images using this printer,
+
+00:10:55.896 --> 00:11:00.695
+and the results were simultaneously incredible and hilarious.
+
+00:11:00.695 --> 00:11:03.778
+First, it prints each color one at a time.
+
+00:11:03.778 --> 00:11:10.855
+So, the entire page gets a pass in yellow ink before&nbsp;it rewinds the paper back to the start and moves on to red.
+
+00:11:10.855 --> 00:11:15.462
+Once that's done, it again rewinds 
+back&nbsp;to the start and puts down some blue.
+
+00:11:15.462 --> 00:11:19.539
+You can see here that it will skip 
+parts of the paper without&nbsp;any blue ink to print.
+
+00:11:19.539 --> 00:11:22.761
+And that saves a good deal of time depending on the image.
+
+00:11:22.761 --> 00:11:28.936
+And finally, it&nbsp;goes back to the start one more time 
+to print a key pass with the black portion of the ribbon.
+
+00:11:28.936 --> 00:11:31.964
+And once it's done, it's done.
+
+00:11:31.964 --> 00:11:36.428
+Now, you can very clearly tell this is Dot Matrix.
+
+00:11:36.428 --> 00:11:40.989
+In order to&nbsp;produce more than the seven possible colors this ribbon affords,
+
+00:11:40.989 --> 00:11:43.669
+the software has to use dithering.
+
+00:11:43.669 --> 00:11:50.121
+And because the dots are kind of big, 
+well, that dithering is extremely obvious.
+
+00:11:50.121 --> 00:11:55.057
+However, this&nbsp;is a pretty small image 
+which makes that problem much more noticeable.
+
+00:11:55.057 --> 00:12:02.115
+I printed out a still frame&nbsp;from the battery video and filled most of the page to allow for as much detail as possible.
+
+00:12:02.115 --> 00:12:06.074
+This&nbsp;took over 10 minutes to print, but honestly
+
+00:12:06.074 --> 00:12:10.883
+it looks way better than I would ever have thought&nbsp;possible!
+
+00:12:10.883 --> 00:12:15.926
+The image is a lot darker than it should be, 
+which is a significant knock against it,
+
+00:12:15.926 --> 00:12:20.339
+but&nbsp;the colors are much more 
+accurate than I would have expected.
+
+00:12:20.339 --> 00:12:24.045
+My skin tone, for example, looks&nbsp;fairly natural.
+
+00:12:24.045 --> 00:12:28.077
+And while again, the dithering is quite obvious,
+
+00:12:28.077 --> 00:12:33.244
+overall, this is way closer&nbsp;to reality than I expected it to be.
+
+00:12:33.244 --> 00:12:37.956
+However, there are a couple 
+of pretty significant color&nbsp;rendering errors.
+
+00:12:37.956 --> 00:12:43.296
+The green cubbies behind me 
+are way darker than they appear in the actual image.
+
+00:12:43.296 --> 00:12:49.772
+And this blue-gray cubby here - that's supposed to be purple.
+
+00:12:49.772 --> 00:12:55.014
+This reinforces my belief that this&nbsp;
+ribbon isn't actually CMYK,
+
+00:12:55.014 --> 00:12:58.697
+but is instead yellow, red, blue, black.
+
+00:12:58.697 --> 00:13:01.689
+It cannot produce bright purples&nbsp;
+or pinks,
+
+00:13:01.689 --> 00:13:08.523
+likely because both the magenta and the cyan are too dark because they're actually red&nbsp;and blue.
+
+00:13:08.523 --> 00:13:11.977
+Likewise, greens are always rendered much darker than they should be
+
+00:13:11.977 --> 00:13:17.002
+because it can't&nbsp;make the bright green 
+a mix of yellow and cyan will produce.
+
+00:13:17.002 --> 00:13:20.506
+It doesn't have cyan, it has blue.
+
+00:13:20.506 --> 00:13:28.592
+The MacPalette II software shows cyan and magenta in this little printing animation as it does the&nbsp;passes,
+
+00:13:28.592 --> 00:13:33.138
+but I'm pretty sure the people behind the driver knew that was not quite so honest
+
+00:13:33.138 --> 00:13:40.492
+and that the ribbon was in fact red, blue, and yellow because I feel like the colors would&nbsp;be way more screwed up otherwise.
+
+00:13:40.492 --> 00:13:47.703
+To be clear, this is not the sort of thing 
+anyone ever expected&nbsp;this printer to get used for.
+
+00:13:47.703 --> 00:13:51.351
+The MacPalette II software seems to me like a sort of
+
+00:13:51.351 --> 00:13:54.759
+"well we might as well try" sort of a deal.
+
+00:13:54.759 --> 00:13:58.390
+But, uh, speaking of software,
+
+00:13:58.390 --> 00:14:02.248
+you may notice I haven't shown&nbsp;you much of that.
+
+00:14:02.248 --> 00:14:09.453
+Well, literally last night, as in I was just printing 
+with this yesterday to test a theory of mine,
+
+00:14:09.453 --> 00:14:13.419
+the power supply in this thing let the magic smoke out.
+
+00:14:13.419 --> 00:14:20.442
+I'm very glad I was&nbsp;able to print out this piece of clip art 
+before it died because it expresses my feelings quite well.
+
+00:14:20.442 --> 00:14:25.316
+A fair amount of stuff on this board got really, really hot.
+
+00:14:25.316 --> 00:14:30.324
+I tried to bodge a repair on a pad&nbsp;
+which let go, but no dice.
+
+00:14:30.324 --> 00:14:37.013
+The office didn't smell weird today, so I'm inclined to think much of&nbsp;this damage happened in the past, but regardless,
+
+00:14:37.013 --> 00:14:38.223
+it's cooked.
+
+00:14:38.223 --> 00:14:42.611
+It's making a weird whining noise,&nbsp;
+and the computer will not boot.
+
+00:14:42.611 --> 00:14:44.224
+Which is a real bummer.
+
+00:14:44.224 --> 00:14:48.220
+I have ordered a replacement power supply,&nbsp;and hopefully nothing else was damaged,
+
+00:14:48.220 --> 00:14:51.976
+but now that I literally can't test the remaining things&nbsp;I wanted to test,
+
+00:14:51.976 --> 00:14:54.317
+and this video has gone off the rails,
+
+00:14:54.317 --> 00:14:59.782
+well, I might as well let the script go off&nbsp;the rails and finish up with some bullet points of things to cover.
+
+00:14:59.782 --> 00:15:07.316
+First, I don't know if it's&nbsp;my specific printer or if they're all like this, but the ribbon cartridge isn't held very securely.
+
+00:15:07.316 --> 00:15:12.232
+And that means it has a habit 
+of printing between two colors a little bit.
+
+00:15:12.232 --> 00:15:18.170
+Lotta prints started with&nbsp;
+mostly yellow but a bit of red on the edge of each pass.
+
+00:15:18.170 --> 00:15:22.149
+You can tell just by looking at it 
+that the&nbsp;pins are hitting a little low.
+
+00:15:22.149 --> 00:15:23.587
+And given the wear pattern,
+
+00:15:23.587 --> 00:15:28.909
+you can also tell that there's going to&nbsp;be a bit of cross-contamination between the colors as time goes on,
+
+00:15:28.909 --> 00:15:32.197
+no matter how well-aligned this&nbsp;thing is.
+
+00:15:32.197 --> 00:15:36.126
+Now, remember how I said it's printing everything too dark?
+
+00:15:36.126 --> 00:15:39.184
+There's a whole bunch of&nbsp;potential reasons that could be the case,
+
+00:15:39.184 --> 00:15:44.306
+so I did a bunch of testing to try and nail down just&nbsp;
+what exactly is going on here.
+
+00:15:44.306 --> 00:15:48.682
+This is a fairly dark image, but this one here really isn't.
+
+00:15:48.682 --> 00:15:52.011
+And the sky is much darker than it should be.
+
+00:15:52.011 --> 00:15:55.391
+Same goes for this image. 
+The sky again should be&nbsp;quite pale.
+
+00:15:55.391 --> 00:15:59.425
+In fact, this whole image 
+is a pretty pale image as I sent it to the printer.
+
+00:15:59.425 --> 00:16:01.751
+And yet,&nbsp;it came out like this.
+
+00:16:01.751 --> 00:16:06.144
+I thought it might just be because the shadows need to be elevated.
+
+00:16:06.144 --> 00:16:14.785
+So, I did a little test print here with three different copies of the same scene, elevating the&nbsp;shadows 100% in two different passes,
+
+00:16:14.785 --> 00:16:20.594
+and it kind of fixes the problem, 
+but it also became worse&nbsp;in other ways.
+
+00:16:20.594 --> 00:16:23.975
+Here's another test print where I lightened up the shadows a bit.
+
+00:16:23.975 --> 00:16:27.846
+And I think&nbsp;in general, 
+we're just dealing with the limits of the dithering.
+
+00:16:27.846 --> 00:16:33.561
+The individual dots are just&nbsp;so big 
+that if they get close enough to touch,
+
+00:16:33.561 --> 00:16:35.606
+everything becomes really dark.
+
+00:16:35.606 --> 00:16:42.422
+And if you&nbsp;try to render a really light color, 
+well, then they just become super obvious.
+
+00:16:42.422 --> 00:16:46.432
+I think&nbsp;it's basically just a 
+fundamental limitation of this thing's DPI,
+
+00:16:46.432 --> 00:16:51.896
+and the people behind the MacPalette II 
+software just did the best they could.
+
+00:16:51.896 --> 00:16:54.546
+However, a theory occurred to me later on,
+
+00:16:54.546 --> 00:16:59.620
+which&nbsp;was, well, when I printed this 
+image out, the ribbon was completely fresh.
+
+00:16:59.620 --> 00:17:03.769
+And like a typewriter&nbsp;ribbon, over time, it's going to wear out.
+
+00:17:03.769 --> 00:17:08.152
+So, and this was the literal 
+last thing I printed before&nbsp;the computer died,
+
+00:17:08.152 --> 00:17:12.635
+I printed this again to see has the color changed at all?
+
+00:17:12.635 --> 00:17:21.682
+And it maybe got a&nbsp;tiny bit lighter, but overall it's still doing the same crushing blacks that it was in the original&nbsp;print.
+
+00:17:21.682 --> 00:17:26.219
+So, I really think fundamentally it's just a limiting of dithering.
+
+00:17:26.219 --> 00:17:28.274
+By the way, speaking of&nbsp;
+dithering.
+
+00:17:29.204 --> 00:17:31.440
+This is why I usually script things.
+
+00:17:32.320 --> 00:17:37.644
+There's two copies of this because in the software&nbsp;
+it gave different options for dithering
+
+00:17:37.644 --> 00:17:40.796
+and I tried to use two different options.
+
+00:17:40.796 --> 00:17:43.941
+But as&nbsp;far as I can tell, these prints are literally identical.
+
+00:17:43.941 --> 00:17:47.959
+The pattern of dithering in every 
+spot&nbsp;I've checked looks exactly the same.
+
+00:17:47.959 --> 00:17:54.458
+So, I'm not sure if that just isn't relevant to full color&nbsp;
+images or if I'm misinterpreting the software.
+
+00:17:54.458 --> 00:18:00.581
+And the thing I really wanted to test, 
+but I can't&nbsp;now, is the image quality
+
+00:18:00.581 --> 00:18:05.043
+because I printed all of these images in the best quality mode.
+
+00:18:05.043 --> 00:18:11.783
+I never&nbsp;tested the medium quality mode. And it might be that that actually renders colors a little&nbsp;more accurately
+
+00:18:11.783 --> 00:18:16.026
+because I think it just does 
+a single pass, but again, that's just "I think."
+
+00:18:16.026 --> 00:18:19.540
+I don't actually know because the computer has died.
+
+00:18:19.540 --> 00:18:22.314
+I may do an update on this 
+assuming I get&nbsp;this working again,
+
+00:18:22.314 --> 00:18:25.124
+and I hope I do, otherwise...
+
+00:18:25.124 --> 00:18:29.818
+well, I don't want to have to play around with&nbsp;all the stuff you need to play around with to get modern computers talking to this
+
+00:18:29.818 --> 00:18:31.775
+'cuz that's&nbsp;just not my jam.
+
+00:18:31.775 --> 00:18:37.527
+This page of random clip art I found on here 
+also teaches us a few things about&nbsp;the printer.
+
+00:18:37.527 --> 00:18:40.833
+First, this is clearly the thing it's best at.
+
+00:18:40.833 --> 00:18:46.158
+Simple graphics with outlines&nbsp;
+and solid colors are something that it can do reasonably well.
+
+00:18:46.158 --> 00:18:50.615
+And even if it has to do a&nbsp;
+weird kind of dithering, which is very obvious,
+
+00:18:50.615 --> 00:18:54.299
+it's at least a consistent pattern, much like&nbsp;half tone printing.
+
+00:18:54.299 --> 00:18:56.710
+This looks surprisingly good.
+
+00:18:56.710 --> 00:18:59.531
+But it also has a lot of problems.
+
+00:18:59.531 --> 00:19:03.808
+There's a lot&nbsp;of smearing that's happened 
+where it shouldn't have printed anything.
+
+00:19:03.808 --> 00:19:09.140
+This happens with this&nbsp;printer with the 
+black and white ribbon, too - or just the black ribbon.
+
+00:19:09.140 --> 00:19:15.543
+So, I'm not sure&nbsp;if that's just a general problem with these particular dot matrix printers or if mine has a&nbsp;problem.
+
+00:19:15.543 --> 00:19:17.019
+So, I'm leaving that out there.
+
+00:19:17.019 --> 00:19:23.791
+But also, this image here is what 
+really sold the "it's not&nbsp;cyan and magenta" for me
+
+00:19:23.791 --> 00:19:27.113
+because this part of the arrow should be a bright magenta,
+
+00:19:27.113 --> 00:19:31.604
+a hot pink&nbsp;color, and it came out like a purpley gray.
+
+00:19:31.604 --> 00:19:36.940
+And again, this - I'm not sure if it's this - 
+I think&nbsp;this is supposed to be a true cyan.
+
+00:19:36.940 --> 00:19:39.720
+I would love to double check, but I can't.
+
+00:19:39.720 --> 00:19:42.000
+Uh, and that I think&nbsp;is supposed to be a lime green.
+
+00:19:42.000 --> 00:19:49.778
+So, bright greens, magentas, cyans, it just cannot render&nbsp;
+correctly, which is why I'm fairly convinced...
+
+00:19:52.191 --> 00:19:53.583
+[laughs]
+
+00:19:53.583 --> 00:19:54.787
+Where did it go?
+
+00:19:54.787 --> 00:19:55.806
+Oh.
+
+00:19:55.806 --> 00:19:59.140
+I'm fairly convinced&nbsp;this is just red, blue, and yellow.
+
+00:19:59.140 --> 00:20:03.682
+You can also just tell by looking at it, 
+but you know,&nbsp;I'm giving credence to
+
+00:20:03.682 --> 00:20:07.781
+"the ribbon probably looks different than 
+the actual color that it puts&nbsp;onto the page."
+
+00:20:07.781 --> 00:20:13.066
+Oh yeah, and as a final note, which could possibly complicate the&nbsp;"everything is a little too dark" thing,
+
+00:20:13.066 --> 00:20:18.146
+this ribbon is the most strongly inked dot&nbsp;
+matrix ribbon I've ever used.
+
+00:20:18.146 --> 00:20:20.233
+The thing in here was new.
+
+00:20:20.233 --> 00:20:23.357
+I found it in a thrift store&nbsp;
+without a ribbon, so I had to buy a new one.
+
+00:20:23.357 --> 00:20:25.608
+And they were still available in stores at that&nbsp;time.
+
+00:20:25.608 --> 00:20:27.153
+I think I got it at Staples.
+
+00:20:27.153 --> 00:20:33.506
+But even the brand new ribbon I put in here was printing,&nbsp;
+you know, dark, but it wasn't a true black.
+
+00:20:33.506 --> 00:20:39.566
+This thing though, I'm frankly kind of shocked&nbsp;at how dark the ink is on this paper.
+
+00:20:39.566 --> 00:20:44.959
+It could simply be the ribbon I found at Staples or&nbsp;
+wherever was very old or just kind of not good,
+
+00:20:44.959 --> 00:20:47.060
+and my experience is therefore not relevant.
+
+00:20:47.060 --> 00:20:52.849
+But&nbsp;I'm still really shocked at how 
+darkly this thing can print even just black text.
+
+00:20:52.849 --> 00:20:56.959
+And now a clunky&nbsp;transition into my closing words.
+
+00:20:56.959 --> 00:21:04.116
+Still though, this is a technology that I mainly associate with&nbsp;
+printing arcane bureaucratic forms, ancient cash registers,
+
+00:21:04.116 --> 00:21:08.504
+or the server room of a business 
+to log&nbsp;call records or something like that.
+
+00:21:08.504 --> 00:21:16.382
+Just knowing that it's possible to get one of these to produce&nbsp;
+reasonably accurate colors in a high-ish resolution image
+
+00:21:16.382 --> 00:21:18.198
+is wild!
+
+00:21:18.198 --> 00:21:21.103
+You still can't look too closely&nbsp;
+at any of these images.
+
+00:21:21.103 --> 00:21:28.738
+Those pins are so large that technically this thing's native resolution&nbsp;doesn't even hit 100 dpi.
+
+00:21:28.738 --> 00:21:36.739
+But from a distance, other than the slightly off colors and the very&nbsp;obvious lines between passes of the print head,
+
+00:21:37.175 --> 00:21:39.472
+this doesn't look half bad!
+
+00:21:39.472 --> 00:21:42.652
+But I will say&nbsp;since the day I found this thing,
+
+00:21:42.652 --> 00:21:46.562
+I have been disappointed by one particular aspect of it.
+
+00:21:46.562 --> 00:21:50.888
+It&nbsp;sounds pretty much like I expect a dot matrix printer to sound,
+
+00:21:50.888 --> 00:21:54.936
+but it's a little off from&nbsp;
+what lives in my headcanon.
+
+00:21:54.936 --> 00:21:56.399
+Which is of course
+
+00:21:56.399 --> 00:21:58.119
+[enter The Paper]
+
+00:21:58.904 --> 00:22:03.713
+Okay. And now we'll have to fill in a bit of dead&nbsp;space to let the music fade in.
+
+00:22:03.713 --> 00:22:06.257
+Probably need a little more than that.
+
+00:22:06.257 --> 00:22:07.548
+Little more.
+
+00:22:07.548 --> 00:22:11.013
+Thinking we need just a biiiit more.
+
+00:22:11.013 --> 00:22:11.601
+Okay.
+
+00:22:12.367 --> 00:22:14.936
+♫ near-letter-quality smooth jazz ♫
+
+00:22:16.240 --> 00:22:20.199
+Arranged, arranged, arranged.
+
+00:22:20.199 --> 00:22:22.054
+There's some&nbsp;vocals to fix that flub.
+
+00:22:22.054 --> 00:22:25.476
+How about a chart? He asked Helvetically.
+
+00:22:25.476 --> 00:22:27.191
+I forgot about that&nbsp;delivery.
+
+00:22:27.191 --> 00:22:31.855
+These black and red ribbons were particularly useful for accounting documents.
+
+00:22:31.855 --> 00:22:33.427
+And were quite common.
+
+00:22:34.677 --> 00:22:36.490
+What? That was a weird delivery.
+
+00:22:36.490 --> 00:22:39.003
+Actually could manage to color print...
+
+00:22:39.003 --> 00:22:39.735
+Oops.
+
+00:22:39.735 --> 00:22:41.751
+...wanted to get some full color imadages onto
+
+00:22:41.751 --> 00:22:45.706
+[sigh] I'm having a hard time saying that.
+
+00:22:45.706 --> 00:22:47.676
+Full. Color.&nbsp;Images.
+
+00:22:47.676 --> 00:22:50.617
+...a quick test with some Word Art, because of course,
+
+00:22:50.617 --> 00:22:57.945
+I immediately wanted to get some&nbsp;full color imadages ondadoto this thing and print them out just to see what this could&nbsp;do.
+
+00:22:57.945 --> 00:23:00.403
+What the hell happened with that? [laughter]
+
+00:23:02.467 --> 00:23:07.724
+it is much too much effort 
+to come up with a captions gag, I'm afraid.
+
+00:23:07.724 --> 00:23:10.683
+Pretend this is funny.
+
+00:23:13.956 --> 00:23:15.956
+you've had a grand old time
+
